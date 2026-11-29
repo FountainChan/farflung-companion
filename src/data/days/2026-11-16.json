@@ -319,6 +319,12 @@
           "tier": "farflung"
         },
         {
+          "code": "DMA",
+          "name": "Dominica",
+          "share": 0.001,
+          "tier": "farflung"
+        },
+        {
           "code": "NGA",
           "name": "Nigeria",
           "share": 0.001,
@@ -336,11 +342,11 @@
         "traveller": 2,
         "wayfarer": 17,
         "uncharted": 30,
-        "farflung": 3
+        "farflung": 4
       },
       "hints": {
-        "answerCount": 53,
-        "farflungCount": 3,
+        "answerCount": 54,
+        "farflungCount": 4,
         "initials": [
           "A",
           "B",

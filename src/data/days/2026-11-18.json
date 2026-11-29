@@ -351,7 +351,7 @@
         {
           "code": "DEU",
           "name": "Germany",
-          "share": 0.363,
+          "share": 0.361,
           "tier": "tourist"
         },
         {
@@ -363,7 +363,7 @@
         {
           "code": "GBR",
           "name": "United Kingdom",
-          "share": 0.064,
+          "share": 0.063,
           "tier": "wayfarer"
         },
         {
@@ -399,13 +399,13 @@
         {
           "code": "AUS",
           "name": "Australia",
-          "share": 0.024,
+          "share": 0.023,
           "tier": "wayfarer"
         },
         {
           "code": "CAN",
           "name": "Canada",
-          "share": 0.024,
+          "share": 0.023,
           "tier": "wayfarer"
         },
         {
@@ -503,17 +503,23 @@
           "name": "Japan",
           "share": 0.005,
           "tier": "farflung"
+        },
+        {
+          "code": "NOR",
+          "name": "Norway",
+          "share": 0.005,
+          "tier": "uncharted"
         }
       ],
       "tiers": {
         "tourist": 1,
         "traveller": 1,
         "wayfarer": 10,
-        "uncharted": 13,
+        "uncharted": 14,
         "farflung": 1
       },
       "hints": {
-        "answerCount": 26,
+        "answerCount": 27,
         "farflungCount": 1,
         "initials": [
           "A",
@@ -668,7 +674,7 @@
         {
           "code": "MEX",
           "name": "Mexico",
-          "share": 0.084,
+          "share": 0.083,
           "tier": "traveller"
         },
         {
@@ -942,6 +948,12 @@
           "tier": "uncharted"
         },
         {
+          "code": "PAK",
+          "name": "Pakistan",
+          "share": 0.002,
+          "tier": "uncharted"
+        },
+        {
           "code": "TUV",
           "name": "Tuvalu",
           "share": 0.002,
@@ -970,11 +982,11 @@
         "tourist": 1,
         "traveller": 2,
         "wayfarer": 13,
-        "uncharted": 34,
+        "uncharted": 35,
         "farflung": 2
       },
       "hints": {
-        "answerCount": 52,
+        "answerCount": 53,
         "farflungCount": 2,
         "initials": [
           "A",

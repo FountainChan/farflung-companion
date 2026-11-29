@@ -394,6 +394,12 @@
           "tier": "farflung"
         },
         {
+          "code": "FSM",
+          "name": "Micronesia",
+          "share": 0.002,
+          "tier": "farflung"
+        },
+        {
           "code": "KEN",
           "name": "Kenya",
           "share": 0.002,
@@ -435,11 +441,11 @@
         "traveller": 3,
         "wayfarer": 4,
         "uncharted": 17,
-        "farflung": 9
+        "farflung": 10
       },
       "hints": {
-        "answerCount": 36,
-        "farflungCount": 9,
+        "answerCount": 37,
+        "farflungCount": 10,
         "initials": [
           "A",
           "B",

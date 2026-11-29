@@ -442,25 +442,25 @@
         {
           "code": "USA",
           "name": "United States",
-          "share": 0.282,
+          "share": 0.281,
           "tier": "tourist"
         },
         {
           "code": "GBR",
           "name": "United Kingdom",
-          "share": 0.121,
+          "share": 0.12,
           "tier": "traveller"
         },
         {
           "code": "AUS",
           "name": "Australia",
-          "share": 0.101,
+          "share": 0.1,
           "tier": "traveller"
         },
         {
           "code": "CAN",
           "name": "Canada",
-          "share": 0.086,
+          "share": 0.085,
           "tier": "traveller"
         },
         {
@@ -602,6 +602,18 @@
           "tier": "farflung"
         },
         {
+          "code": "HUN",
+          "name": "Hungary",
+          "share": 0.002,
+          "tier": "farflung"
+        },
+        {
+          "code": "MEX",
+          "name": "Mexico",
+          "share": 0.002,
+          "tier": "farflung"
+        },
+        {
           "code": "SVK",
           "name": "Slovakia",
           "share": 0.002,
@@ -619,11 +631,11 @@
         "traveller": 3,
         "wayfarer": 9,
         "uncharted": 13,
-        "farflung": 3
+        "farflung": 5
       },
       "hints": {
-        "answerCount": 29,
-        "farflungCount": 3,
+        "answerCount": 31,
+        "farflungCount": 5,
         "initials": [
           "A",
           "B",
@@ -631,9 +643,11 @@
           "D",
           "F",
           "G",
+          "H",
           "I",
           "J",
           "K",
+          "M",
           "N",
           "P",
           "Q",
@@ -661,7 +675,7 @@
         {
           "code": "GBR",
           "name": "United Kingdom",
-          "share": 0.298,
+          "share": 0.297,
           "tier": "tourist"
         },
         {
@@ -863,6 +877,18 @@
           "tier": "farflung"
         },
         {
+          "code": "PRT",
+          "name": "Portugal",
+          "share": 0.001,
+          "tier": "farflung"
+        },
+        {
+          "code": "ROU",
+          "name": "Romania",
+          "share": 0.001,
+          "tier": "farflung"
+        },
+        {
           "code": "KEN",
           "name": "Kenya",
           "share": 0.001,
@@ -874,11 +900,11 @@
         "traveller": 3,
         "wayfarer": 12,
         "uncharted": 15,
-        "farflung": 4
+        "farflung": 6
       },
       "hints": {
-        "answerCount": 35,
-        "farflungCount": 4,
+        "answerCount": 37,
+        "farflungCount": 6,
         "initials": [
           "A",
           "B",

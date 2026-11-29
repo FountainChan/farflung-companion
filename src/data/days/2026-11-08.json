@@ -389,7 +389,7 @@
         {
           "code": "DEU",
           "name": "Germany",
-          "share": 0.3,
+          "share": 0.299,
           "tier": "tourist"
         },
         {
@@ -543,6 +543,12 @@
           "tier": "farflung"
         },
         {
+          "code": "EST",
+          "name": "Estonia",
+          "share": 0.003,
+          "tier": "farflung"
+        },
+        {
           "code": "MCO",
           "name": "Monaco",
           "share": 0.003,
@@ -560,15 +566,16 @@
         "traveller": 2,
         "wayfarer": 6,
         "uncharted": 7,
-        "farflung": 12
+        "farflung": 13
       },
       "hints": {
-        "answerCount": 28,
-        "farflungCount": 12,
+        "answerCount": 29,
+        "farflungCount": 13,
         "initials": [
           "A",
           "B",
           "C",
+          "E",
           "F",
           "G",
           "I",

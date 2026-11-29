@@ -1326,7 +1326,7 @@
         {
           "code": "ITA",
           "name": "Italy",
-          "share": 0.405,
+          "share": 0.404,
           "tier": "tourist"
         },
         {
@@ -1480,6 +1480,12 @@
           "tier": "uncharted"
         },
         {
+          "code": "JPN",
+          "name": "Japan",
+          "share": 0.002,
+          "tier": "uncharted"
+        },
+        {
           "code": "COL",
           "name": "Colombia",
           "share": 0.001,
@@ -1496,11 +1502,11 @@
         "tourist": 1,
         "traveller": 2,
         "wayfarer": 5,
-        "uncharted": 19,
+        "uncharted": 20,
         "farflung": 1
       },
       "hints": {
-        "answerCount": 28,
+        "answerCount": 29,
         "farflungCount": 1,
         "initials": [
           "A",
@@ -1509,6 +1515,7 @@
           "F",
           "G",
           "I",
+          "J",
           "M",
           "N",
           "R",

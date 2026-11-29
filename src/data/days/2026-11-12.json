@@ -242,7 +242,7 @@
         {
           "code": "USA",
           "name": "United States",
-          "share": 0.162,
+          "share": 0.161,
           "tier": "tourist"
         },
         {
@@ -564,6 +564,24 @@
           "tier": "farflung"
         },
         {
+          "code": "BLR",
+          "name": "Belarus",
+          "share": 0.001,
+          "tier": "farflung"
+        },
+        {
+          "code": "CPV",
+          "name": "Cape Verde",
+          "share": 0.001,
+          "tier": "farflung"
+        },
+        {
+          "code": "KWT",
+          "name": "Kuwait",
+          "share": 0.001,
+          "tier": "farflung"
+        },
+        {
           "code": "PHL",
           "name": "Philippines",
           "share": 0.001,
@@ -587,11 +605,11 @@
         "traveller": 3,
         "wayfarer": 19,
         "uncharted": 30,
-        "farflung": 4
+        "farflung": 7
       },
       "hints": {
-        "answerCount": 57,
-        "farflungCount": 4,
+        "answerCount": 60,
+        "farflungCount": 7,
         "initials": [
           "A",
           "B",
@@ -603,6 +621,7 @@
           "H",
           "I",
           "J",
+          "K",
           "M",
           "N",
           "P",
@@ -632,19 +651,19 @@
         {
           "code": "USA",
           "name": "United States",
-          "share": 0.52,
+          "share": 0.517,
           "tier": "tourist"
         },
         {
           "code": "CAN",
           "name": "Canada",
-          "share": 0.185,
+          "share": 0.184,
           "tier": "traveller"
         },
         {
           "code": "MEX",
           "name": "Mexico",
-          "share": 0.139,
+          "share": 0.138,
           "tier": "traveller"
         },
         {
@@ -656,7 +675,7 @@
         {
           "code": "BLZ",
           "name": "Belize",
-          "share": 0.035,
+          "share": 0.034,
           "tier": "wayfarer"
         },
         {
@@ -674,13 +693,13 @@
         {
           "code": "CZE",
           "name": "Czechia",
-          "share": 0.012,
+          "share": 0.011,
           "tier": "uncharted"
         },
         {
           "code": "DEU",
           "name": "Germany",
-          "share": 0.012,
+          "share": 0.011,
           "tier": "uncharted"
         },
         {
@@ -688,6 +707,12 @@
           "name": "France",
           "share": 0.009,
           "tier": "farflung"
+        },
+        {
+          "code": "BHS",
+          "name": "Bahamas",
+          "share": 0.006,
+          "tier": "uncharted"
         },
         {
           "code": "FJI",
@@ -706,11 +731,11 @@
         "tourist": 1,
         "traveller": 2,
         "wayfarer": 2,
-        "uncharted": 6,
+        "uncharted": 7,
         "farflung": 1
       },
       "hints": {
-        "answerCount": 12,
+        "answerCount": 13,
         "farflungCount": 1,
         "initials": [
           "A",

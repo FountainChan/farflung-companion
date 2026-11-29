@@ -251,7 +251,7 @@
         {
           "code": "THA",
           "name": "Thailand",
-          "share": 0.461,
+          "share": 0.459,
           "tier": "tourist"
         },
         {
@@ -269,7 +269,7 @@
         {
           "code": "IND",
           "name": "India",
-          "share": 0.04,
+          "share": 0.039,
           "tier": "wayfarer"
         },
         {
@@ -305,31 +305,31 @@
         {
           "code": "ARE",
           "name": "United Arab Emirates",
-          "share": 0.016,
+          "share": 0.015,
           "tier": "uncharted"
         },
         {
           "code": "ARG",
           "name": "Argentina",
-          "share": 0.016,
+          "share": 0.015,
           "tier": "uncharted"
         },
         {
           "code": "FIN",
           "name": "Finland",
-          "share": 0.016,
+          "share": 0.015,
           "tier": "uncharted"
         },
         {
           "code": "GRC",
           "name": "Greece",
-          "share": 0.016,
+          "share": 0.015,
           "tier": "uncharted"
         },
         {
           "code": "TUR",
           "name": "Türkiye",
-          "share": 0.016,
+          "share": 0.015,
           "tier": "uncharted"
         },
         {
@@ -417,6 +417,12 @@
           "tier": "farflung"
         },
         {
+          "code": "SWE",
+          "name": "Sweden",
+          "share": 0.002,
+          "tier": "farflung"
+        },
+        {
           "code": "SLB",
           "name": "Solomon Islands",
           "share": 0.002,
@@ -434,11 +440,11 @@
         "traveller": 1,
         "wayfarer": 6,
         "uncharted": 14,
-        "farflung": 8
+        "farflung": 9
       },
       "hints": {
-        "answerCount": 30,
-        "farflungCount": 8,
+        "answerCount": 31,
+        "farflungCount": 9,
         "initials": [
           "A",
           "B",

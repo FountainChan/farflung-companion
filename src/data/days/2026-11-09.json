@@ -6,7 +6,7 @@
       "id": "triumphal-arch-capital",
       "text": "Pin a country with a triumphal arch in its capital",
       "accepts": "country",
-      "note": "Ancient or modern, and memorial arches built in the style count. Tehran's Azadi Tower and Kyiv's rainbow arch are not triumphal arches. Tashkent's, Montevideo's, Phnom Penh's replica and Prague's Matthias Gate are close calls.",
+      "note": "Ancient or modern, and memorial arches built in the style count. Tehran's Azadi Tower and Kyiv's rainbow arch are not triumphal arches. Tashkent's, Montevideo's, Ulaanbaatar's, Phnom Penh's and Beijing's replicas, and Prague's Matthias Gate are close calls.",
       "gems": [
         "LAO",
         "CAF",
@@ -17,31 +17,31 @@
         {
           "code": "FRA",
           "name": "France",
-          "share": 0.356,
+          "share": 0.354,
           "tier": "tourist"
         },
         {
           "code": "ITA",
           "name": "Italy",
-          "share": 0.102,
+          "share": 0.101,
           "tier": "traveller"
         },
         {
           "code": "GBR",
           "name": "United Kingdom",
-          "share": 0.089,
+          "share": 0.088,
           "tier": "traveller"
         },
         {
           "code": "ESP",
           "name": "Spain",
-          "share": 0.085,
+          "share": 0.084,
           "tier": "traveller"
         },
         {
           "code": "IND",
           "name": "India",
-          "share": 0.085,
+          "share": 0.084,
           "tier": "traveller"
         },
         {
@@ -243,8 +243,32 @@
           "tier": "farflung"
         },
         {
+          "code": "CHN",
+          "name": "China",
+          "share": 0.002,
+          "tier": "uncharted"
+        },
+        {
+          "code": "DOM",
+          "name": "Dominican Republic",
+          "share": 0.002,
+          "tier": "uncharted"
+        },
+        {
+          "code": "EGY",
+          "name": "Egypt",
+          "share": 0.002,
+          "tier": "uncharted"
+        },
+        {
           "code": "KHM",
           "name": "Cambodia",
+          "share": 0.002,
+          "tier": "uncharted"
+        },
+        {
+          "code": "MNG",
+          "name": "Mongolia",
           "share": 0.002,
           "tier": "uncharted"
         },
@@ -265,16 +289,18 @@
         "tourist": 1,
         "traveller": 4,
         "wayfarer": 6,
-        "uncharted": 27,
+        "uncharted": 31,
         "farflung": 3
       },
       "hints": {
-        "answerCount": 41,
+        "answerCount": 45,
         "farflungCount": 3,
         "initials": [
           "A",
           "B",
           "C",
+          "D",
+          "E",
           "F",
           "G",
           "I",

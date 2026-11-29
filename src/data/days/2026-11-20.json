@@ -343,7 +343,7 @@
       "id": "hotter-than-50c",
       "text": "Pin a country whose highest recorded temperature is over 50°C",
       "accepts": "country",
-      "note": "A record is a weather station's air reading. Doubted readings are close calls: Israel, Afghanistan, Senegal, Mauritania, Niger and Mali.",
+      "note": "A record is a weather station's air reading. Doubted readings are close calls: Israel, Afghanistan, Kazakhstan, Senegal, Mauritania, Niger and Mali.",
       "gems": [
         "TKM",
         "PSE"
@@ -383,7 +383,7 @@
         {
           "code": "KWT",
           "name": "Kuwait",
-          "share": 0.057,
+          "share": 0.056,
           "tier": "wayfarer"
         },
         {
@@ -489,6 +489,12 @@
           "tier": "farflung"
         },
         {
+          "code": "KAZ",
+          "name": "Kazakhstan",
+          "share": 0.002,
+          "tier": "uncharted"
+        },
+        {
           "code": "MLI",
           "name": "Mali",
           "share": 0.002,
@@ -523,11 +529,11 @@
         "tourist": 1,
         "traveller": 4,
         "wayfarer": 10,
-        "uncharted": 11,
+        "uncharted": 12,
         "farflung": 2
       },
       "hints": {
-        "answerCount": 28,
+        "answerCount": 29,
         "farflungCount": 2,
         "initials": [
           "A",

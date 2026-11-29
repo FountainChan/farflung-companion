@@ -400,7 +400,7 @@
       "id": "ice-age-cave-art",
       "text": "Pin a country with cave paintings from the last Ice Age",
       "accepts": "country",
-      "note": "Pigment drawings and painted stones in caves or shelters count, disputed dates included. The last Ice Age ended about 11,700 years ago. Algeria, Slovenia, Turkey, Peru, Myanmar, Ireland and Mexico count as close calls, on dates near that line or not yet confirmed.",
+      "note": "Pigment drawings and painted stones in caves or shelters count, disputed dates included. The last Ice Age ended about 11,700 years ago. Algeria, Slovenia, Turkey, Peru, Myanmar, Ireland, Mexico and Iran count as close calls, on dates near that line or not yet confirmed.",
       "gems": [
         "IDN"
       ],
@@ -409,7 +409,7 @@
         {
           "code": "FRA",
           "name": "France",
-          "share": 0.186,
+          "share": 0.185,
           "tier": "tourist"
         },
         {
@@ -587,6 +587,12 @@
           "tier": "farflung"
         },
         {
+          "code": "IRN",
+          "name": "Iran",
+          "share": 0.002,
+          "tier": "farflung"
+        },
+        {
           "code": "MEX",
           "name": "Mexico",
           "share": 0.002,
@@ -622,11 +628,11 @@
         "traveller": 2,
         "wayfarer": 13,
         "uncharted": 13,
-        "farflung": 6
+        "farflung": 7
       },
       "hints": {
-        "answerCount": 35,
-        "farflungCount": 6,
+        "answerCount": 36,
+        "farflungCount": 7,
         "initials": [
           "A",
           "B",

@@ -789,7 +789,7 @@
         {
           "code": "PER",
           "name": "Peru",
-          "share": 0.073,
+          "share": 0.072,
           "tier": "wayfarer"
         },
         {
@@ -837,7 +837,7 @@
         {
           "code": "GBR",
           "name": "United Kingdom",
-          "share": 0.021,
+          "share": 0.02,
           "tier": "wayfarer"
         },
         {
@@ -1081,8 +1081,20 @@
           "tier": "uncharted"
         },
         {
+          "code": "BEL",
+          "name": "Belgium",
+          "share": 0.001,
+          "tier": "uncharted"
+        },
+        {
           "code": "LBN",
           "name": "Lebanon",
+          "share": 0.001,
+          "tier": "uncharted"
+        },
+        {
+          "code": "TJK",
+          "name": "Tajikistan",
           "share": 0.001,
           "tier": "uncharted"
         },
@@ -1103,11 +1115,11 @@
         "tourist": 1,
         "traveller": 0,
         "wayfarer": 9,
-        "uncharted": 41,
+        "uncharted": 43,
         "farflung": 2
       },
       "hints": {
-        "answerCount": 53,
+        "answerCount": 55,
         "farflungCount": 2,
         "initials": [
           "A",
