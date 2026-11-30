@@ -15,13 +15,13 @@
         {
           "code": "NLD",
           "name": "Netherlands",
-          "share": 0.158,
+          "share": 0.152,
           "tier": "tourist"
         },
         {
           "code": "USA",
           "name": "United States",
-          "share": 0.086,
+          "share": 0.085,
           "tier": "traveller"
         },
         {
@@ -201,7 +201,7 @@
         {
           "code": "TUN",
           "name": "Tunisia",
-          "share": 0.007,
+          "share": 0.006,
           "tier": "uncharted"
         },
         {
@@ -283,6 +283,18 @@
           "tier": "uncharted"
         },
         {
+          "code": "MLT",
+          "name": "Malta",
+          "share": 0.003,
+          "tier": "uncharted"
+        },
+        {
+          "code": "MNE",
+          "name": "Montenegro",
+          "share": 0.003,
+          "tier": "uncharted"
+        },
+        {
           "code": "MRT",
           "name": "Mauritania",
           "share": 0.003,
@@ -307,6 +319,12 @@
           "tier": "farflung"
         },
         {
+          "code": "SGP",
+          "name": "Singapore",
+          "share": 0.002,
+          "tier": "farflung"
+        },
+        {
           "code": "SUR",
           "name": "Suriname",
           "share": 0.002,
@@ -317,12 +335,12 @@
         "tourist": 1,
         "traveller": 2,
         "wayfarer": 21,
-        "uncharted": 22,
-        "farflung": 4
+        "uncharted": 24,
+        "farflung": 5
       },
       "hints": {
-        "answerCount": 50,
-        "farflungCount": 4,
+        "answerCount": 53,
+        "farflungCount": 5,
         "initials": [
           "A",
           "B",
@@ -355,7 +373,7 @@
       "id": "official-slavic-language",
       "text": "Pin a country where a Slavic language is an official language (Official nationally, regionally or locally)",
       "accepts": "country",
-      "note": "Counts national, regional and local official status, from Austria and Germany to Brazil. Tajikistan names Russian for interethnic use only.",
+      "note": "National, regional and local official status count. Tajikistan also counts for Russian’s constitutional role in interethnic communication.",
       "gems": [
         "BRA"
       ],
@@ -364,25 +382,25 @@
         {
           "code": "RUS",
           "name": "Russia",
-          "share": 0.28,
+          "share": 0.278,
           "tier": "tourist"
         },
         {
           "code": "POL",
           "name": "Poland",
-          "share": 0.135,
+          "share": 0.134,
           "tier": "traveller"
         },
         {
           "code": "UKR",
           "name": "Ukraine",
-          "share": 0.105,
+          "share": 0.104,
           "tier": "traveller"
         },
         {
           "code": "CZE",
           "name": "Czechia",
-          "share": 0.065,
+          "share": 0.064,
           "tier": "wayfarer"
         },
         {
@@ -476,6 +494,12 @@
           "tier": "uncharted"
         },
         {
+          "code": "TJK",
+          "name": "Tajikistan",
+          "share": 0.006,
+          "tier": "uncharted"
+        },
+        {
           "code": "ITA",
           "name": "Italy",
           "share": 0.006,
@@ -498,23 +522,30 @@
           "name": "Brazil",
           "share": 0.003,
           "tier": "farflung"
+        },
+        {
+          "code": "HUN",
+          "name": "Hungary",
+          "share": 0.003,
+          "tier": "farflung"
         }
       ],
       "tiers": {
         "tourist": 1,
         "traveller": 2,
         "wayfarer": 9,
-        "uncharted": 9,
-        "farflung": 2
+        "uncharted": 10,
+        "farflung": 3
       },
       "hints": {
-        "answerCount": 23,
-        "farflungCount": 2,
+        "answerCount": 25,
+        "farflungCount": 3,
         "initials": [
           "A",
           "B",
           "C",
           "G",
+          "H",
           "I",
           "K",
           "M",
@@ -522,6 +553,7 @@
           "P",
           "R",
           "S",
+          "T",
           "U"
         ],
         "topHint": {
@@ -660,7 +692,7 @@
         {
           "code": "ARE",
           "name": "United Arab Emirates",
-          "share": 0.088,
+          "share": 0.087,
           "tier": "traveller"
         },
         {
@@ -672,7 +704,7 @@
         {
           "code": "CZE",
           "name": "Czechia",
-          "share": 0.054,
+          "share": 0.053,
           "tier": "wayfarer"
         },
         {
@@ -790,6 +822,12 @@
           "tier": "farflung"
         },
         {
+          "code": "MLT",
+          "name": "Malta",
+          "share": 0.002,
+          "tier": "farflung"
+        },
+        {
           "code": "MYS",
           "name": "Malaysia",
           "share": 0.002,
@@ -801,11 +839,11 @@
         "traveller": 3,
         "wayfarer": 11,
         "uncharted": 8,
-        "farflung": 3
+        "farflung": 4
       },
       "hints": {
-        "answerCount": 26,
-        "farflungCount": 3,
+        "answerCount": 27,
+        "farflungCount": 4,
         "initials": [
           "A",
           "B",
@@ -830,9 +868,9 @@
     },
     {
       "id": "international-dark-sky-reserves",
-      "text": "Pin a country with an International Dark Sky Reserve (DarkSky International Reserves only)",
+      "text": "Pin a country with an official dark sky reserve or park (Reserves, parks, sanctuaries or places)",
       "accepts": "country",
-      "note": "Counts DarkSky International's certified Reserves only, not Dark Sky Parks, Sanctuaries, Communities, or Starlight reserves.",
+      "note": "Counts any country with an officially designated dark sky place: reserves, parks, sanctuaries, communities, Starlight designations, or national dark sky reserves and parks (as tracked by DarkSky International, the Starlight Foundation, IUCN DSAG, and national agencies).",
       "gems": [
         "MEX"
       ],
@@ -841,88 +879,294 @@
         {
           "code": "USA",
           "name": "United States",
-          "share": 0.308,
+          "share": 0.145,
           "tier": "tourist"
         },
         {
           "code": "GBR",
           "name": "United Kingdom",
-          "share": 0.175,
-          "tier": "traveller"
+          "share": 0.082,
+          "tier": "wayfarer"
         },
         {
           "code": "CAN",
           "name": "Canada",
-          "share": 0.123,
-          "tier": "traveller"
+          "share": 0.058,
+          "tier": "wayfarer"
         },
         {
           "code": "AUS",
           "name": "Australia",
-          "share": 0.082,
+          "share": 0.039,
           "tier": "wayfarer"
         },
         {
           "code": "NZL",
           "name": "New Zealand",
-          "share": 0.082,
+          "share": 0.039,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "CHL",
+          "name": "Chile",
+          "share": 0.034,
           "tier": "wayfarer"
         },
         {
           "code": "FRA",
           "name": "France",
-          "share": 0.072,
+          "share": 0.034,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "ESP",
+          "name": "Spain",
+          "share": 0.031,
           "tier": "wayfarer"
         },
         {
           "code": "DEU",
           "name": "Germany",
-          "share": 0.062,
+          "share": 0.029,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "JPN",
+          "name": "Japan",
+          "share": 0.027,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "NOR",
+          "name": "Norway",
+          "share": 0.027,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "PRT",
+          "name": "Portugal",
+          "share": 0.027,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "FIN",
+          "name": "Finland",
+          "share": 0.024,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "SWE",
+          "name": "Sweden",
+          "share": 0.024,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "IND",
+          "name": "India",
+          "share": 0.022,
           "tier": "wayfarer"
         },
         {
           "code": "IRL",
           "name": "Ireland",
-          "share": 0.046,
+          "share": 0.022,
           "tier": "wayfarer"
+        },
+        {
+          "code": "ITA",
+          "name": "Italy",
+          "share": 0.022,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "ZAF",
+          "name": "South Africa",
+          "share": 0.022,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "BRA",
+          "name": "Brazil",
+          "share": 0.019,
+          "tier": "uncharted"
+        },
+        {
+          "code": "CHE",
+          "name": "Switzerland",
+          "share": 0.019,
+          "tier": "uncharted"
+        },
+        {
+          "code": "ISR",
+          "name": "Israel",
+          "share": 0.019,
+          "tier": "uncharted"
+        },
+        {
+          "code": "CHN",
+          "name": "China",
+          "share": 0.017,
+          "tier": "uncharted"
+        },
+        {
+          "code": "DNK",
+          "name": "Denmark",
+          "share": 0.017,
+          "tier": "uncharted"
+        },
+        {
+          "code": "KOR",
+          "name": "South Korea",
+          "share": 0.015,
+          "tier": "uncharted"
+        },
+        {
+          "code": "NLD",
+          "name": "Netherlands",
+          "share": 0.015,
+          "tier": "uncharted"
+        },
+        {
+          "code": "POL",
+          "name": "Poland",
+          "share": 0.015,
+          "tier": "uncharted"
+        },
+        {
+          "code": "ARG",
+          "name": "Argentina",
+          "share": 0.012,
+          "tier": "uncharted"
+        },
+        {
+          "code": "GRC",
+          "name": "Greece",
+          "share": 0.012,
+          "tier": "uncharted"
+        },
+        {
+          "code": "PER",
+          "name": "Peru",
+          "share": 0.012,
+          "tier": "uncharted"
+        },
+        {
+          "code": "THA",
+          "name": "Thailand",
+          "share": 0.012,
+          "tier": "uncharted"
+        },
+        {
+          "code": "CZE",
+          "name": "Czechia",
+          "share": 0.011,
+          "tier": "uncharted"
+        },
+        {
+          "code": "HUN",
+          "name": "Hungary",
+          "share": 0.011,
+          "tier": "uncharted"
+        },
+        {
+          "code": "COL",
+          "name": "Colombia",
+          "share": 0.01,
+          "tier": "uncharted"
+        },
+        {
+          "code": "SAU",
+          "name": "Saudi Arabia",
+          "share": 0.01,
+          "tier": "uncharted"
         },
         {
           "code": "NAM",
           "name": "Namibia",
-          "share": 0.02,
+          "share": 0.009,
           "tier": "uncharted"
         },
         {
           "code": "AUT",
           "name": "Austria",
-          "share": 0.018,
+          "share": 0.009,
+          "tier": "uncharted"
+        },
+        {
+          "code": "HRV",
+          "name": "Croatia",
+          "share": 0.009,
+          "tier": "uncharted"
+        },
+        {
+          "code": "TWN",
+          "name": "Taiwan",
+          "share": 0.009,
+          "tier": "uncharted"
+        },
+        {
+          "code": "BWA",
+          "name": "Botswana",
+          "share": 0.007,
+          "tier": "uncharted"
+        },
+        {
+          "code": "SVK",
+          "name": "Slovakia",
+          "share": 0.007,
+          "tier": "uncharted"
+        },
+        {
+          "code": "CRI",
+          "name": "Costa Rica",
+          "share": 0.006,
           "tier": "uncharted"
         },
         {
           "code": "MEX",
           "name": "Mexico",
-          "share": 0.012,
+          "share": 0.006,
           "tier": "farflung"
+        },
+        {
+          "code": "AND",
+          "name": "Andorra",
+          "share": 0.004,
+          "tier": "uncharted"
+        },
+        {
+          "code": "LUX",
+          "name": "Luxembourg",
+          "share": 0.003,
+          "tier": "uncharted"
         }
       ],
       "tiers": {
         "tourist": 1,
-        "traveller": 2,
-        "wayfarer": 5,
-        "uncharted": 2,
+        "traveller": 0,
+        "wayfarer": 17,
+        "uncharted": 25,
         "farflung": 1
       },
       "hints": {
-        "answerCount": 11,
+        "answerCount": 44,
         "farflungCount": 1,
         "initials": [
           "A",
+          "B",
           "C",
+          "D",
           "F",
           "G",
+          "H",
           "I",
+          "J",
+          "L",
           "M",
           "N",
+          "P",
+          "S",
+          "T",
           "U"
         ],
         "topHint": {

@@ -15,31 +15,31 @@
         {
           "code": "GBR",
           "name": "United Kingdom",
-          "share": 0.401,
+          "share": 0.398,
           "tier": "tourist"
         },
         {
           "code": "FRA",
           "name": "France",
-          "share": 0.146,
+          "share": 0.145,
           "tier": "traveller"
         },
         {
           "code": "DNK",
           "name": "Denmark",
-          "share": 0.091,
+          "share": 0.09,
           "tier": "traveller"
         },
         {
           "code": "DEU",
           "name": "Germany",
-          "share": 0.055,
+          "share": 0.054,
           "tier": "wayfarer"
         },
         {
           "code": "USA",
           "name": "United States",
-          "share": 0.046,
+          "share": 0.045,
           "tier": "wayfarer"
         },
         {
@@ -51,7 +51,7 @@
         {
           "code": "ISR",
           "name": "Israel",
-          "share": 0.035,
+          "share": 0.034,
           "tier": "wayfarer"
         },
         {
@@ -69,7 +69,7 @@
         {
           "code": "CYP",
           "name": "Cyprus",
-          "share": 0.025,
+          "share": 0.024,
           "tier": "wayfarer"
         },
         {
@@ -119,17 +119,23 @@
           "name": "Kazakhstan",
           "share": 0.008,
           "tier": "farflung"
+        },
+        {
+          "code": "ROU",
+          "name": "Romania",
+          "share": 0.008,
+          "tier": "uncharted"
         }
       ],
       "tiers": {
         "tourist": 1,
         "traveller": 2,
         "wayfarer": 8,
-        "uncharted": 6,
+        "uncharted": 7,
         "farflung": 1
       },
       "hints": {
-        "answerCount": 18,
+        "answerCount": 19,
         "farflungCount": 1,
         "initials": [
           "A",
@@ -556,7 +562,7 @@
       "id": "republic-of-venice-lands",
       "text": "Pin a country whose land was once ruled by the Republic of Venice (District government counts, trade does not)",
       "accepts": "country",
-      "note": "Venice governed districts in Acre and Tyre. The United Kingdom counts for its sovereign base areas on Cyprus.",
+      "note": "Venice governed districts in Acre, Tyre and Tana. The United Kingdom counts for its sovereign base areas on Cyprus.",
       "gems": [
         "BIH",
         "LBN",
@@ -567,31 +573,31 @@
         {
           "code": "ITA",
           "name": "Italy",
-          "share": 0.48,
+          "share": 0.475,
           "tier": "tourist"
         },
         {
           "code": "GRC",
           "name": "Greece",
-          "share": 0.15,
+          "share": 0.148,
           "tier": "traveller"
         },
         {
           "code": "HRV",
           "name": "Croatia",
-          "share": 0.12,
+          "share": 0.119,
           "tier": "traveller"
         },
         {
           "code": "CYP",
           "name": "Cyprus",
-          "share": 0.07,
+          "share": 0.069,
           "tier": "wayfarer"
         },
         {
           "code": "MNE",
           "name": "Montenegro",
-          "share": 0.05,
+          "share": 0.049,
           "tier": "wayfarer"
         },
         {
@@ -635,17 +641,23 @@
           "name": "Lebanon",
           "share": 0.011,
           "tier": "farflung"
+        },
+        {
+          "code": "RUS",
+          "name": "Russia",
+          "share": 0.011,
+          "tier": "uncharted"
         }
       ],
       "tiers": {
         "tourist": 1,
         "traveller": 2,
         "wayfarer": 4,
-        "uncharted": 2,
+        "uncharted": 3,
         "farflung": 3
       },
       "hints": {
-        "answerCount": 12,
+        "answerCount": 13,
         "farflungCount": 3,
         "initials": [
           "A",
@@ -655,6 +667,7 @@
           "I",
           "L",
           "M",
+          "R",
           "S",
           "T",
           "U"
@@ -741,7 +754,7 @@
         {
           "code": "SWE",
           "name": "Sweden",
-          "share": 0.137,
+          "share": 0.136,
           "tier": "tourist"
         },
         {
@@ -1099,6 +1112,12 @@
           "tier": "uncharted"
         },
         {
+          "code": "GRC",
+          "name": "Greece",
+          "share": 0.002,
+          "tier": "farflung"
+        },
+        {
           "code": "GNB",
           "name": "Guinea-Bissau",
           "share": 0.001,
@@ -1116,11 +1135,11 @@
         "traveller": 3,
         "wayfarer": 22,
         "uncharted": 34,
-        "farflung": 2
+        "farflung": 3
       },
       "hints": {
-        "answerCount": 62,
-        "farflungCount": 2,
+        "answerCount": 63,
+        "farflungCount": 3,
         "initials": [
           "A",
           "B",

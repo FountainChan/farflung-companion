@@ -1023,13 +1023,13 @@
         {
           "code": "ARG",
           "name": "Argentina",
-          "share": 0.022,
+          "share": 0.021,
           "tier": "wayfarer"
         },
         {
           "code": "IDN",
           "name": "Indonesia",
-          "share": 0.022,
+          "share": 0.021,
           "tier": "wayfarer"
         },
         {
@@ -1047,13 +1047,13 @@
         {
           "code": "COL",
           "name": "Colombia",
-          "share": 0.021,
+          "share": 0.02,
           "tier": "wayfarer"
         },
         {
           "code": "ISR",
           "name": "Israel",
-          "share": 0.021,
+          "share": 0.02,
           "tier": "wayfarer"
         },
         {
@@ -1089,25 +1089,25 @@
         {
           "code": "EGY",
           "name": "Egypt",
-          "share": 0.005,
+          "share": 0.004,
           "tier": "uncharted"
         },
         {
           "code": "MMR",
           "name": "Myanmar",
-          "share": 0.005,
+          "share": 0.004,
           "tier": "uncharted"
         },
         {
           "code": "PER",
           "name": "Peru",
-          "share": 0.005,
+          "share": 0.004,
           "tier": "uncharted"
         },
         {
           "code": "TUR",
           "name": "Türkiye",
-          "share": 0.005,
+          "share": 0.004,
           "tier": "uncharted"
         },
         {
@@ -1137,31 +1137,31 @@
         {
           "code": "BGD",
           "name": "Bangladesh",
-          "share": 0.004,
+          "share": 0.003,
           "tier": "uncharted"
         },
         {
           "code": "BOL",
           "name": "Bolivia",
-          "share": 0.003,
+          "share": 0.002,
           "tier": "uncharted"
         },
         {
           "code": "DZA",
           "name": "Algeria",
-          "share": 0.003,
+          "share": 0.002,
           "tier": "uncharted"
         },
         {
           "code": "ECU",
           "name": "Ecuador",
-          "share": 0.003,
+          "share": 0.002,
           "tier": "uncharted"
         },
         {
           "code": "HRV",
           "name": "Croatia",
-          "share": 0.003,
+          "share": 0.002,
           "tier": "uncharted"
         },
         {
@@ -1201,15 +1201,21 @@
           "tier": "uncharted"
         },
         {
+          "code": "GHA",
+          "name": "Ghana",
+          "share": 0.001,
+          "tier": "farflung"
+        },
+        {
           "code": "TUN",
           "name": "Tunisia",
-          "share": 0.001,
+          "share": 0,
           "tier": "farflung"
         },
         {
           "code": "URY",
           "name": "Uruguay",
-          "share": 0.001,
+          "share": 0,
           "tier": "farflung"
         },
         {
@@ -1230,11 +1236,11 @@
         "traveller": 3,
         "wayfarer": 15,
         "uncharted": 24,
-        "farflung": 4
+        "farflung": 5
       },
       "hints": {
-        "answerCount": 47,
-        "farflungCount": 4,
+        "answerCount": 48,
+        "farflungCount": 5,
         "initials": [
           "A",
           "B",

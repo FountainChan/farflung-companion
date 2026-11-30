@@ -15,7 +15,7 @@
         {
           "code": "USA",
           "name": "United States",
-          "share": 0.16,
+          "share": 0.159,
           "tier": "tourist"
         },
         {
@@ -265,6 +265,12 @@
           "tier": "farflung"
         },
         {
+          "code": "BOL",
+          "name": "Bolivia",
+          "share": 0.002,
+          "tier": "farflung"
+        },
+        {
           "code": "GBR",
           "name": "United Kingdom",
           "share": 0.002,
@@ -294,11 +300,11 @@
         "traveller": 4,
         "wayfarer": 18,
         "uncharted": 18,
-        "farflung": 5
+        "farflung": 6
       },
       "hints": {
-        "answerCount": 46,
-        "farflungCount": 5,
+        "answerCount": 47,
+        "farflungCount": 6,
         "initials": [
           "A",
           "B",
@@ -330,7 +336,7 @@
       "id": "bandung-conference",
       "text": "Pin one of the 29 countries at the 1955 Bandung Conference (Plus three places named in the communiqué)",
       "accepts": "country",
-      "note": "Two delegations now pin as Vietnam. The earlier question also admits Algeria, the Netherlands and Palestine, named in the communiqué.",
+      "note": "Two delegations now pin as Vietnam. The earlier question also admits Algeria, Tunisia, the Netherlands and Palestine, named in the communiqué.",
       "gems": [
         "LBR"
       ],
@@ -339,13 +345,13 @@
         {
           "code": "IDN",
           "name": "Indonesia",
-          "share": 0.272,
+          "share": 0.271,
           "tier": "tourist"
         },
         {
           "code": "IND",
           "name": "India",
-          "share": 0.109,
+          "share": 0.108,
           "tier": "traveller"
         },
         {
@@ -363,7 +369,7 @@
         {
           "code": "JPN",
           "name": "Japan",
-          "share": 0.047,
+          "share": 0.046,
           "tier": "wayfarer"
         },
         {
@@ -441,7 +447,7 @@
         {
           "code": "KHM",
           "name": "Cambodia",
-          "share": 0.016,
+          "share": 0.015,
           "tier": "uncharted"
         },
         {
@@ -521,17 +527,23 @@
           "name": "Liberia",
           "share": 0.003,
           "tier": "farflung"
+        },
+        {
+          "code": "TUN",
+          "name": "Tunisia",
+          "share": 0.003,
+          "tier": "uncharted"
         }
       ],
       "tiers": {
         "tourist": 1,
         "traveller": 2,
         "wayfarer": 10,
-        "uncharted": 17,
+        "uncharted": 18,
         "farflung": 1
       },
       "hints": {
-        "answerCount": 31,
+        "answerCount": 32,
         "farflungCount": 1,
         "initials": [
           "A",
@@ -1055,7 +1067,7 @@
         {
           "code": "USA",
           "name": "United States",
-          "share": 0.423,
+          "share": 0.422,
           "tier": "tourist"
         },
         {
@@ -1137,6 +1149,12 @@
           "tier": "farflung"
         },
         {
+          "code": "ESP",
+          "name": "Spain",
+          "share": 0.001,
+          "tier": "farflung"
+        },
+        {
           "code": "ROU",
           "name": "Romania",
           "share": 0.001,
@@ -1148,11 +1166,11 @@
         "traveller": 3,
         "wayfarer": 5,
         "uncharted": 3,
-        "farflung": 3
+        "farflung": 4
       },
       "hints": {
-        "answerCount": 15,
-        "farflungCount": 3,
+        "answerCount": 16,
+        "farflungCount": 4,
         "initials": [
           "C",
           "E",

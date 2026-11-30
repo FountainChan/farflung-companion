@@ -15,19 +15,19 @@
         {
           "code": "CUB",
           "name": "Cuba",
-          "share": 0.285,
+          "share": 0.283,
           "tier": "tourist"
         },
         {
           "code": "CZE",
           "name": "Czechia",
-          "share": 0.114,
+          "share": 0.113,
           "tier": "traveller"
         },
         {
           "code": "PHL",
           "name": "Philippines",
-          "share": 0.095,
+          "share": 0.094,
           "tier": "traveller"
         },
         {
@@ -147,19 +147,19 @@
         {
           "code": "BIH",
           "name": "Bosnia and Herzegovina",
-          "share": 0.009,
+          "share": 0.008,
           "tier": "uncharted"
         },
         {
           "code": "BTN",
           "name": "Bhutan",
-          "share": 0.009,
+          "share": 0.008,
           "tier": "uncharted"
         },
         {
           "code": "ZWE",
           "name": "Zimbabwe",
-          "share": 0.009,
+          "share": 0.008,
           "tier": "uncharted"
         },
         {
@@ -215,6 +215,30 @@
           "name": "Brunei",
           "share": 0.003,
           "tier": "uncharted"
+        },
+        {
+          "code": "MKD",
+          "name": "North Macedonia",
+          "share": 0.002,
+          "tier": "farflung"
+        },
+        {
+          "code": "MNG",
+          "name": "Mongolia",
+          "share": 0.002,
+          "tier": "farflung"
+        },
+        {
+          "code": "SVN",
+          "name": "Slovenia",
+          "share": 0.002,
+          "tier": "farflung"
+        },
+        {
+          "code": "TWN",
+          "name": "Taiwan",
+          "share": 0.002,
+          "tier": "farflung"
         },
         {
           "code": "ATG",
@@ -318,11 +342,11 @@
         "traveller": 2,
         "wayfarer": 10,
         "uncharted": 21,
-        "farflung": 16
+        "farflung": 20
       },
       "hints": {
-        "answerCount": 50,
-        "farflungCount": 16,
+        "answerCount": 54,
+        "farflungCount": 20,
         "initials": [
           "A",
           "B",
@@ -393,7 +417,7 @@
         {
           "code": "EGY",
           "name": "Egypt",
-          "share": 0.039,
+          "share": 0.038,
           "tier": "wayfarer"
         },
         {
@@ -459,7 +483,7 @@
         {
           "code": "SWE",
           "name": "Sweden",
-          "share": 0.013,
+          "share": 0.012,
           "tier": "uncharted"
         },
         {
@@ -601,6 +625,12 @@
           "tier": "farflung"
         },
         {
+          "code": "VAT",
+          "name": "Vatican City",
+          "share": 0.002,
+          "tier": "farflung"
+        },
+        {
           "code": "YEM",
           "name": "Yemen",
           "share": 0.002,
@@ -612,11 +642,11 @@
         "traveller": 2,
         "wayfarer": 11,
         "uncharted": 15,
-        "farflung": 12
+        "farflung": 13
       },
       "hints": {
-        "answerCount": 41,
-        "farflungCount": 12,
+        "answerCount": 42,
+        "farflungCount": 13,
         "initials": [
           "A",
           "B",
@@ -994,6 +1024,12 @@
           "name": "Australia",
           "share": 0.001,
           "tier": "farflung"
+        },
+        {
+          "code": "CZE",
+          "name": "Czechia",
+          "share": 0.001,
+          "tier": "farflung"
         }
       ],
       "tiers": {
@@ -1001,11 +1037,11 @@
         "traveller": 2,
         "wayfarer": 4,
         "uncharted": 3,
-        "farflung": 2
+        "farflung": 3
       },
       "hints": {
-        "answerCount": 12,
-        "farflungCount": 2,
+        "answerCount": 13,
+        "farflungCount": 3,
         "initials": [
           "A",
           "C",

@@ -550,7 +550,7 @@
         {
           "code": "MYS",
           "name": "Malaysia",
-          "share": 0.025,
+          "share": 0.024,
           "tier": "wayfarer"
         },
         {
@@ -758,6 +758,12 @@
           "tier": "farflung"
         },
         {
+          "code": "UGA",
+          "name": "Uganda",
+          "share": 0.001,
+          "tier": "uncharted"
+        },
+        {
           "code": "ARM",
           "name": "Armenia",
           "share": 0.001,
@@ -768,11 +774,11 @@
         "tourist": 1,
         "traveller": 1,
         "wayfarer": 11,
-        "uncharted": 32,
+        "uncharted": 33,
         "farflung": 1
       },
       "hints": {
-        "answerCount": 46,
+        "answerCount": 47,
         "farflungCount": 1,
         "initials": [
           "A",

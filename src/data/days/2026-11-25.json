@@ -27,7 +27,7 @@
         {
           "code": "TUR",
           "name": "Türkiye",
-          "share": 0.088,
+          "share": 0.087,
           "tier": "traveller"
         },
         {
@@ -165,7 +165,7 @@
         {
           "code": "MKD",
           "name": "North Macedonia",
-          "share": 0.021,
+          "share": 0.02,
           "tier": "wayfarer"
         },
         {
@@ -397,6 +397,12 @@
           "tier": "uncharted"
         },
         {
+          "code": "USA",
+          "name": "United States",
+          "share": 0.002,
+          "tier": "uncharted"
+        },
+        {
           "code": "CAF",
           "name": "Central African Republic",
           "share": 0.002,
@@ -413,11 +419,11 @@
         "tourist": 1,
         "traveller": 2,
         "wayfarer": 24,
-        "uncharted": 36,
+        "uncharted": 37,
         "farflung": 3
       },
       "hints": {
-        "answerCount": 66,
+        "answerCount": 67,
         "farflungCount": 3,
         "initials": [
           "A",
@@ -987,13 +993,13 @@
         {
           "code": "ISR",
           "name": "Israel",
-          "share": 0.035,
+          "share": 0.034,
           "tier": "wayfarer"
         },
         {
           "code": "PAK",
           "name": "Pakistan",
-          "share": 0.035,
+          "share": 0.034,
           "tier": "wayfarer"
         },
         {
@@ -1319,6 +1325,18 @@
           "name": "Nicaragua",
           "share": 0.001,
           "tier": "farflung"
+        },
+        {
+          "code": "NLD",
+          "name": "Netherlands",
+          "share": 0.001,
+          "tier": "farflung"
+        },
+        {
+          "code": "USA",
+          "name": "United States",
+          "share": 0.001,
+          "tier": "farflung"
         }
       ],
       "tiers": {
@@ -1326,11 +1344,11 @@
         "traveller": 1,
         "wayfarer": 21,
         "uncharted": 23,
-        "farflung": 15
+        "farflung": 17
       },
       "hints": {
-        "answerCount": 61,
-        "farflungCount": 15,
+        "answerCount": 63,
+        "farflungCount": 17,
         "initials": [
           "A",
           "B",

@@ -17,7 +17,7 @@
         {
           "code": "FRA",
           "name": "France",
-          "share": 0.354,
+          "share": 0.353,
           "tier": "tourist"
         },
         {
@@ -279,6 +279,12 @@
           "tier": "uncharted"
         },
         {
+          "code": "SAU",
+          "name": "Saudi Arabia",
+          "share": 0.002,
+          "tier": "uncharted"
+        },
+        {
           "code": "TCD",
           "name": "Chad",
           "share": 0.002,
@@ -289,11 +295,11 @@
         "tourist": 1,
         "traveller": 4,
         "wayfarer": 6,
-        "uncharted": 31,
+        "uncharted": 32,
         "farflung": 3
       },
       "hints": {
-        "answerCount": 45,
+        "answerCount": 46,
         "farflungCount": 3,
         "initials": [
           "A",
