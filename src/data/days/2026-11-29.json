@@ -15,7 +15,7 @@
         {
           "code": "NLD",
           "name": "Netherlands",
-          "share": 0.152,
+          "share": 0.151,
           "tier": "tourist"
         },
         {
@@ -27,13 +27,13 @@
         {
           "code": "ISR",
           "name": "Israel",
-          "share": 0.084,
-          "tier": "traveller"
+          "share": 0.083,
+          "tier": "wayfarer"
         },
         {
           "code": "JOR",
           "name": "Jordan",
-          "share": 0.083,
+          "share": 0.082,
           "tier": "wayfarer"
         },
         {
@@ -229,6 +229,12 @@
           "tier": "uncharted"
         },
         {
+          "code": "GUY",
+          "name": "Guyana",
+          "share": 0.005,
+          "tier": "uncharted"
+        },
+        {
           "code": "PER",
           "name": "Peru",
           "share": 0.005,
@@ -333,13 +339,13 @@
       ],
       "tiers": {
         "tourist": 1,
-        "traveller": 2,
-        "wayfarer": 21,
-        "uncharted": 24,
+        "traveller": 1,
+        "wayfarer": 22,
+        "uncharted": 25,
         "farflung": 5
       },
       "hints": {
-        "answerCount": 53,
+        "answerCount": 54,
         "farflungCount": 5,
         "initials": [
           "A",
@@ -674,13 +680,13 @@
         {
           "code": "USA",
           "name": "United States",
-          "share": 0.243,
+          "share": 0.241,
           "tier": "tourist"
         },
         {
           "code": "GBR",
           "name": "United Kingdom",
-          "share": 0.107,
+          "share": 0.106,
           "tier": "traveller"
         },
         {
@@ -710,7 +716,7 @@
         {
           "code": "AUS",
           "name": "Australia",
-          "share": 0.044,
+          "share": 0.043,
           "tier": "wayfarer"
         },
         {
@@ -764,7 +770,7 @@
         {
           "code": "HUN",
           "name": "Hungary",
-          "share": 0.016,
+          "share": 0.015,
           "tier": "uncharted"
         },
         {
@@ -795,6 +801,12 @@
           "code": "CAN",
           "name": "Canada",
           "share": 0.008,
+          "tier": "uncharted"
+        },
+        {
+          "code": "PAK",
+          "name": "Pakistan",
+          "share": 0.007,
           "tier": "uncharted"
         },
         {
@@ -838,11 +850,11 @@
         "tourist": 1,
         "traveller": 3,
         "wayfarer": 11,
-        "uncharted": 8,
+        "uncharted": 9,
         "farflung": 4
       },
       "hints": {
-        "answerCount": 27,
+        "answerCount": 28,
         "farflungCount": 4,
         "initials": [
           "A",
@@ -854,6 +866,7 @@
           "I",
           "M",
           "N",
+          "P",
           "R",
           "S",
           "U",

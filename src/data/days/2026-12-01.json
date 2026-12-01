@@ -1,0 +1,1007 @@
+{
+  "day": "2026-12-01",
+  "expedition": 58,
+  "prompts": [
+    {
+      "id": "polymer-banknotes",
+      "text": "Pin a country that has issued a circulating polymer banknote (Full polymer notes; not paper hybrids or collector-only)",
+      "accepts": "country",
+      "note": "Full-polymer bills, circulating commemoratives, 1980s Tyvek notes, and Eastern Caribbean states; not hybrids or collector notes.",
+      "gems": [
+        "ROU",
+        "HTI",
+        "SLB"
+      ],
+      "gemNote": null,
+      "answers": [
+        {
+          "code": "AUS",
+          "name": "Australia",
+          "share": 0.113,
+          "tier": "tourist"
+        },
+        {
+          "code": "CAN",
+          "name": "Canada",
+          "share": 0.092,
+          "tier": "traveller"
+        },
+        {
+          "code": "GBR",
+          "name": "United Kingdom",
+          "share": 0.09,
+          "tier": "traveller"
+        },
+        {
+          "code": "NZL",
+          "name": "New Zealand",
+          "share": 0.036,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "SGP",
+          "name": "Singapore",
+          "share": 0.029,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "MEX",
+          "name": "Mexico",
+          "share": 0.027,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "CHN",
+          "name": "China",
+          "share": 0.026,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "BRA",
+          "name": "Brazil",
+          "share": 0.025,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "VNM",
+          "name": "Vietnam",
+          "share": 0.025,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "CHL",
+          "name": "Chile",
+          "share": 0.024,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "MYS",
+          "name": "Malaysia",
+          "share": 0.024,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "PHL",
+          "name": "Philippines",
+          "share": 0.024,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "RUS",
+          "name": "Russia",
+          "share": 0.024,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "THA",
+          "name": "Thailand",
+          "share": 0.024,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "ARE",
+          "name": "United Arab Emirates",
+          "share": 0.023,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "BGD",
+          "name": "Bangladesh",
+          "share": 0.023,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "BRB",
+          "name": "Barbados",
+          "share": 0.023,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "CRI",
+          "name": "Costa Rica",
+          "share": 0.023,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "EGY",
+          "name": "Egypt",
+          "share": 0.023,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "IDN",
+          "name": "Indonesia",
+          "share": 0.023,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "ISR",
+          "name": "Israel",
+          "share": 0.023,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "JAM",
+          "name": "Jamaica",
+          "share": 0.023,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "LKA",
+          "name": "Sri Lanka",
+          "share": 0.023,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "MAR",
+          "name": "Morocco",
+          "share": 0.023,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "NGA",
+          "name": "Nigeria",
+          "share": 0.023,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "NPL",
+          "name": "Nepal",
+          "share": 0.023,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "SAU",
+          "name": "Saudi Arabia",
+          "share": 0.023,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "TTO",
+          "name": "Trinidad and Tobago",
+          "share": 0.023,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "AGO",
+          "name": "Angola",
+          "share": 0.003,
+          "tier": "uncharted"
+        },
+        {
+          "code": "ALB",
+          "name": "Albania",
+          "share": 0.003,
+          "tier": "uncharted"
+        },
+        {
+          "code": "BRN",
+          "name": "Brunei",
+          "share": 0.003,
+          "tier": "uncharted"
+        },
+        {
+          "code": "BWA",
+          "name": "Botswana",
+          "share": 0.003,
+          "tier": "uncharted"
+        },
+        {
+          "code": "DOM",
+          "name": "Dominican Republic",
+          "share": 0.003,
+          "tier": "uncharted"
+        },
+        {
+          "code": "FJI",
+          "name": "Fiji",
+          "share": 0.003,
+          "tier": "uncharted"
+        },
+        {
+          "code": "GTM",
+          "name": "Guatemala",
+          "share": 0.003,
+          "tier": "uncharted"
+        },
+        {
+          "code": "HND",
+          "name": "Honduras",
+          "share": 0.003,
+          "tier": "uncharted"
+        },
+        {
+          "code": "LBN",
+          "name": "Lebanon",
+          "share": 0.003,
+          "tier": "uncharted"
+        },
+        {
+          "code": "LBY",
+          "name": "Libya",
+          "share": 0.003,
+          "tier": "uncharted"
+        },
+        {
+          "code": "MDV",
+          "name": "Maldives",
+          "share": 0.003,
+          "tier": "uncharted"
+        },
+        {
+          "code": "MKD",
+          "name": "North Macedonia",
+          "share": 0.003,
+          "tier": "uncharted"
+        },
+        {
+          "code": "MOZ",
+          "name": "Mozambique",
+          "share": 0.003,
+          "tier": "uncharted"
+        },
+        {
+          "code": "MUS",
+          "name": "Mauritius",
+          "share": 0.003,
+          "tier": "uncharted"
+        },
+        {
+          "code": "NAM",
+          "name": "Namibia",
+          "share": 0.003,
+          "tier": "uncharted"
+        },
+        {
+          "code": "NIC",
+          "name": "Nicaragua",
+          "share": 0.003,
+          "tier": "uncharted"
+        },
+        {
+          "code": "OMN",
+          "name": "Oman",
+          "share": 0.003,
+          "tier": "uncharted"
+        },
+        {
+          "code": "PNG",
+          "name": "Papua New Guinea",
+          "share": 0.003,
+          "tier": "uncharted"
+        },
+        {
+          "code": "PRY",
+          "name": "Paraguay",
+          "share": 0.003,
+          "tier": "uncharted"
+        },
+        {
+          "code": "TWN",
+          "name": "Taiwan",
+          "share": 0.003,
+          "tier": "uncharted"
+        },
+        {
+          "code": "URY",
+          "name": "Uruguay",
+          "share": 0.003,
+          "tier": "uncharted"
+        },
+        {
+          "code": "ZMB",
+          "name": "Zambia",
+          "share": 0.003,
+          "tier": "uncharted"
+        },
+        {
+          "code": "ATG",
+          "name": "Antigua and Barbuda",
+          "share": 0.002,
+          "tier": "uncharted"
+        },
+        {
+          "code": "BTN",
+          "name": "Bhutan",
+          "share": 0.002,
+          "tier": "uncharted"
+        },
+        {
+          "code": "CPV",
+          "name": "Cape Verde",
+          "share": 0.002,
+          "tier": "uncharted"
+        },
+        {
+          "code": "DMA",
+          "name": "Dominica",
+          "share": 0.002,
+          "tier": "uncharted"
+        },
+        {
+          "code": "GMB",
+          "name": "Gambia",
+          "share": 0.002,
+          "tier": "uncharted"
+        },
+        {
+          "code": "GRD",
+          "name": "Grenada",
+          "share": 0.002,
+          "tier": "uncharted"
+        },
+        {
+          "code": "GUY",
+          "name": "Guyana",
+          "share": 0.002,
+          "tier": "uncharted"
+        },
+        {
+          "code": "KNA",
+          "name": "Saint Kitts and Nevis",
+          "share": 0.002,
+          "tier": "uncharted"
+        },
+        {
+          "code": "LCA",
+          "name": "Saint Lucia",
+          "share": 0.002,
+          "tier": "uncharted"
+        },
+        {
+          "code": "MRT",
+          "name": "Mauritania",
+          "share": 0.002,
+          "tier": "uncharted"
+        },
+        {
+          "code": "STP",
+          "name": "São Tomé and Príncipe",
+          "share": 0.002,
+          "tier": "uncharted"
+        },
+        {
+          "code": "TKM",
+          "name": "Turkmenistan",
+          "share": 0.002,
+          "tier": "uncharted"
+        },
+        {
+          "code": "TON",
+          "name": "Tonga",
+          "share": 0.002,
+          "tier": "uncharted"
+        },
+        {
+          "code": "VCT",
+          "name": "Saint Vincent and the Grenadines",
+          "share": 0.002,
+          "tier": "uncharted"
+        },
+        {
+          "code": "VUT",
+          "name": "Vanuatu",
+          "share": 0.002,
+          "tier": "uncharted"
+        },
+        {
+          "code": "WSM",
+          "name": "Samoa",
+          "share": 0.002,
+          "tier": "uncharted"
+        },
+        {
+          "code": "HTI",
+          "name": "Haiti",
+          "share": 0.002,
+          "tier": "farflung"
+        },
+        {
+          "code": "ROU",
+          "name": "Romania",
+          "share": 0.002,
+          "tier": "farflung"
+        },
+        {
+          "code": "SLB",
+          "name": "Solomon Islands",
+          "share": 0.002,
+          "tier": "farflung"
+        }
+      ],
+      "tiers": {
+        "tourist": 1,
+        "traveller": 2,
+        "wayfarer": 25,
+        "uncharted": 38,
+        "farflung": 3
+      },
+      "hints": {
+        "answerCount": 69,
+        "farflungCount": 3,
+        "initials": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H",
+          "I",
+          "J",
+          "L",
+          "M",
+          "N",
+          "O",
+          "P",
+          "R",
+          "S",
+          "T",
+          "U",
+          "V",
+          "Z"
+        ],
+        "topHint": {
+          "initials": "A",
+          "letters": 9
+        }
+      }
+    },
+    {
+      "id": "statue-of-liberty-replicas",
+      "text": "Pin a country that has had an outdoor public replica of the Statue of Liberty at least 2.5 metres tall (Statue height, excluding pedestal; not parodies)",
+      "accepts": "country",
+      "note": "Past or present outdoor public replicas at least 2.5 m tall (statue only), excluding indoor models, souvenirs, and adapted parodies.",
+      "gems": [
+        "ARG",
+        "VNM",
+        "COL"
+      ],
+      "gemNote": null,
+      "answers": [
+        {
+          "code": "USA",
+          "name": "United States",
+          "share": 0.255,
+          "tier": "tourist"
+        },
+        {
+          "code": "FRA",
+          "name": "France",
+          "share": 0.196,
+          "tier": "traveller"
+        },
+        {
+          "code": "JPN",
+          "name": "Japan",
+          "share": 0.108,
+          "tier": "traveller"
+        },
+        {
+          "code": "BRA",
+          "name": "Brazil",
+          "share": 0.088,
+          "tier": "traveller"
+        },
+        {
+          "code": "GBR",
+          "name": "United Kingdom",
+          "share": 0.049,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "DEU",
+          "name": "Germany",
+          "share": 0.044,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "CHN",
+          "name": "China",
+          "share": 0.039,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "AUS",
+          "name": "Australia",
+          "share": 0.029,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "IND",
+          "name": "India",
+          "share": 0.025,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "MEX",
+          "name": "Mexico",
+          "share": 0.025,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "NOR",
+          "name": "Norway",
+          "share": 0.022,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "ISR",
+          "name": "Israel",
+          "share": 0.018,
+          "tier": "uncharted"
+        },
+        {
+          "code": "PAK",
+          "name": "Pakistan",
+          "share": 0.015,
+          "tier": "uncharted"
+        },
+        {
+          "code": "PHL",
+          "name": "Philippines",
+          "share": 0.015,
+          "tier": "uncharted"
+        },
+        {
+          "code": "TWN",
+          "name": "Taiwan",
+          "share": 0.015,
+          "tier": "uncharted"
+        },
+        {
+          "code": "PAN",
+          "name": "Panama",
+          "share": 0.012,
+          "tier": "uncharted"
+        },
+        {
+          "code": "ROU",
+          "name": "Romania",
+          "share": 0.012,
+          "tier": "uncharted"
+        },
+        {
+          "code": "XKX",
+          "name": "Kosovo",
+          "share": 0.01,
+          "tier": "uncharted"
+        },
+        {
+          "code": "ARG",
+          "name": "Argentina",
+          "share": 0.009,
+          "tier": "farflung"
+        },
+        {
+          "code": "VNM",
+          "name": "Vietnam",
+          "share": 0.008,
+          "tier": "farflung"
+        },
+        {
+          "code": "COL",
+          "name": "Colombia",
+          "share": 0.007,
+          "tier": "farflung"
+        }
+      ],
+      "tiers": {
+        "tourist": 1,
+        "traveller": 3,
+        "wayfarer": 7,
+        "uncharted": 7,
+        "farflung": 3
+      },
+      "hints": {
+        "answerCount": 21,
+        "farflungCount": 3,
+        "initials": [
+          "A",
+          "B",
+          "C",
+          "F",
+          "G",
+          "I",
+          "J",
+          "K",
+          "M",
+          "N",
+          "P",
+          "R",
+          "T",
+          "U",
+          "V"
+        ],
+        "topHint": {
+          "initials": "U S",
+          "letters": 12
+        }
+      }
+    },
+    {
+      "id": "volcanic-new-islands",
+      "text": "Pin a country where a volcanic eruption has created a new island (Temporary islands count; mud volcanoes excluded)",
+      "accepts": "country",
+      "note": "Historical magmatic eruptions forming permanent or temporary islands, including later-merged cones; France counts for New Caledonia.",
+      "gems": [
+        "ITA",
+        "YEM",
+        "SLV"
+      ],
+      "gemNote": null,
+      "answers": [
+        {
+          "code": "ISL",
+          "name": "Iceland",
+          "share": 0.251,
+          "tier": "tourist"
+        },
+        {
+          "code": "JPN",
+          "name": "Japan",
+          "share": 0.145,
+          "tier": "traveller"
+        },
+        {
+          "code": "IDN",
+          "name": "Indonesia",
+          "share": 0.116,
+          "tier": "traveller"
+        },
+        {
+          "code": "TON",
+          "name": "Tonga",
+          "share": 0.097,
+          "tier": "traveller"
+        },
+        {
+          "code": "USA",
+          "name": "United States",
+          "share": 0.077,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "GRC",
+          "name": "Greece",
+          "share": 0.048,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "PHL",
+          "name": "Philippines",
+          "share": 0.044,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "PRT",
+          "name": "Portugal",
+          "share": 0.039,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "VUT",
+          "name": "Vanuatu",
+          "share": 0.029,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "RUS",
+          "name": "Russia",
+          "share": 0.024,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "NZL",
+          "name": "New Zealand",
+          "share": 0.023,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "SLB",
+          "name": "Solomon Islands",
+          "share": 0.017,
+          "tier": "uncharted"
+        },
+        {
+          "code": "FRA",
+          "name": "France",
+          "share": 0.016,
+          "tier": "uncharted"
+        },
+        {
+          "code": "PNG",
+          "name": "Papua New Guinea",
+          "share": 0.015,
+          "tier": "uncharted"
+        },
+        {
+          "code": "VCT",
+          "name": "Saint Vincent and the Grenadines",
+          "share": 0.015,
+          "tier": "uncharted"
+        },
+        {
+          "code": "ITA",
+          "name": "Italy",
+          "share": 0.015,
+          "tier": "farflung"
+        },
+        {
+          "code": "SLV",
+          "name": "El Salvador",
+          "share": 0.014,
+          "tier": "farflung"
+        },
+        {
+          "code": "YEM",
+          "name": "Yemen",
+          "share": 0.014,
+          "tier": "farflung"
+        }
+      ],
+      "tiers": {
+        "tourist": 1,
+        "traveller": 3,
+        "wayfarer": 7,
+        "uncharted": 4,
+        "farflung": 3
+      },
+      "hints": {
+        "answerCount": 18,
+        "farflungCount": 3,
+        "initials": [
+          "E",
+          "F",
+          "G",
+          "I",
+          "J",
+          "N",
+          "P",
+          "R",
+          "S",
+          "T",
+          "U",
+          "V",
+          "Y"
+        ],
+        "topHint": {
+          "initials": "I",
+          "letters": 7
+        }
+      }
+    },
+    {
+      "id": "charles-darwin-beagle",
+      "text": "Pin a country Charles Darwin visited on the voyage of HMS Beagle (Only places Darwin went ashore; Tenerife excluded)",
+      "accepts": "country",
+      "note": "Countries by today's borders where Darwin landed in 1831-1836; France counts for French Polynesia and Tenerife was quarantined.",
+      "gems": [
+        "FRA",
+        "MUS",
+        "PRT"
+      ],
+      "gemNote": null,
+      "answers": [
+        {
+          "code": "ECU",
+          "name": "Ecuador",
+          "share": 0.258,
+          "tier": "tourist"
+        },
+        {
+          "code": "GBR",
+          "name": "United Kingdom",
+          "share": 0.144,
+          "tier": "traveller"
+        },
+        {
+          "code": "ARG",
+          "name": "Argentina",
+          "share": 0.113,
+          "tier": "traveller"
+        },
+        {
+          "code": "CHL",
+          "name": "Chile",
+          "share": 0.103,
+          "tier": "traveller"
+        },
+        {
+          "code": "AUS",
+          "name": "Australia",
+          "share": 0.093,
+          "tier": "traveller"
+        },
+        {
+          "code": "BRA",
+          "name": "Brazil",
+          "share": 0.088,
+          "tier": "traveller"
+        },
+        {
+          "code": "NZL",
+          "name": "New Zealand",
+          "share": 0.052,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "PER",
+          "name": "Peru",
+          "share": 0.041,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "ZAF",
+          "name": "South Africa",
+          "share": 0.031,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "URY",
+          "name": "Uruguay",
+          "share": 0.019,
+          "tier": "uncharted"
+        },
+        {
+          "code": "CPV",
+          "name": "Cape Verde",
+          "share": 0.016,
+          "tier": "uncharted"
+        },
+        {
+          "code": "FRA",
+          "name": "France",
+          "share": 0.015,
+          "tier": "farflung"
+        },
+        {
+          "code": "MUS",
+          "name": "Mauritius",
+          "share": 0.013,
+          "tier": "farflung"
+        },
+        {
+          "code": "PRT",
+          "name": "Portugal",
+          "share": 0.013,
+          "tier": "farflung"
+        }
+      ],
+      "tiers": {
+        "tourist": 1,
+        "traveller": 5,
+        "wayfarer": 3,
+        "uncharted": 2,
+        "farflung": 3
+      },
+      "hints": {
+        "answerCount": 14,
+        "farflungCount": 3,
+        "initials": [
+          "A",
+          "B",
+          "C",
+          "E",
+          "F",
+          "M",
+          "N",
+          "P",
+          "S",
+          "U"
+        ],
+        "topHint": {
+          "initials": "E",
+          "letters": 7
+        }
+      }
+    },
+    {
+      "id": "underwater-post-offices",
+      "text": "Pin a country that has had an underwater post office or postbox (Wet or dry submerged boxes collecting real mail)",
+      "accepts": "country",
+      "note": "Wet diver boxes and dry submerged chambers collecting real mail, past or present; the United States counts for the U.S. Virgin Islands.",
+      "gems": [
+        "NOR",
+        "BHS"
+      ],
+      "gemNote": null,
+      "answers": [
+        {
+          "code": "VUT",
+          "name": "Vanuatu",
+          "share": 0.463,
+          "tier": "tourist"
+        },
+        {
+          "code": "JPN",
+          "name": "Japan",
+          "share": 0.226,
+          "tier": "traveller"
+        },
+        {
+          "code": "MYS",
+          "name": "Malaysia",
+          "share": 0.134,
+          "tier": "traveller"
+        },
+        {
+          "code": "TWN",
+          "name": "Taiwan",
+          "share": 0.067,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "USA",
+          "name": "United States",
+          "share": 0.057,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "IDN",
+          "name": "Indonesia",
+          "share": 0.02,
+          "tier": "uncharted"
+        },
+        {
+          "code": "NOR",
+          "name": "Norway",
+          "share": 0.017,
+          "tier": "farflung"
+        },
+        {
+          "code": "BHS",
+          "name": "Bahamas",
+          "share": 0.016,
+          "tier": "farflung"
+        }
+      ],
+      "tiers": {
+        "tourist": 1,
+        "traveller": 2,
+        "wayfarer": 2,
+        "uncharted": 1,
+        "farflung": 2
+      },
+      "hints": {
+        "answerCount": 8,
+        "farflungCount": 2,
+        "initials": [
+          "B",
+          "I",
+          "J",
+          "M",
+          "N",
+          "T",
+          "U",
+          "V"
+        ],
+        "topHint": {
+          "initials": "V",
+          "letters": 7
+        }
+      }
+    }
+  ]
+}
