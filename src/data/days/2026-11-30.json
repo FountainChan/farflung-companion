@@ -15,7 +15,7 @@
         {
           "code": "GRC",
           "name": "Greece",
-          "share": 0.217,
+          "share": 0.216,
           "tier": "tourist"
         },
         {
@@ -33,7 +33,7 @@
         {
           "code": "EGY",
           "name": "Egypt",
-          "share": 0.081,
+          "share": 0.08,
           "tier": "wayfarer"
         },
         {
@@ -117,7 +117,7 @@
         {
           "code": "IRN",
           "name": "Iran",
-          "share": 0.016,
+          "share": 0.015,
           "tier": "uncharted"
         },
         {
@@ -211,6 +211,12 @@
           "tier": "uncharted"
         },
         {
+          "code": "YEM",
+          "name": "Yemen",
+          "share": 0.004,
+          "tier": "uncharted"
+        },
+        {
           "code": "SDN",
           "name": "Sudan",
           "share": 0.003,
@@ -239,11 +245,11 @@
         "tourist": 1,
         "traveller": 2,
         "wayfarer": 12,
-        "uncharted": 18,
+        "uncharted": 19,
         "farflung": 4
       },
       "hints": {
-        "answerCount": 37,
+        "answerCount": 38,
         "farflungCount": 4,
         "initials": [
           "A",
@@ -263,7 +269,8 @@
           "R",
           "S",
           "T",
-          "U"
+          "U",
+          "Y"
         ],
         "topHint": {
           "initials": "G",
@@ -284,7 +291,7 @@
         {
           "code": "RUS",
           "name": "Russia",
-          "share": 0.255,
+          "share": 0.254,
           "tier": "tourist"
         },
         {
@@ -552,6 +559,12 @@
           "tier": "uncharted"
         },
         {
+          "code": "COD",
+          "name": "DR Congo",
+          "share": 0.001,
+          "tier": "uncharted"
+        },
+        {
           "code": "PRT",
           "name": "Portugal",
           "share": 0.001,
@@ -712,11 +725,11 @@
         "tourist": 1,
         "traveller": 2,
         "wayfarer": 26,
-        "uncharted": 38,
+        "uncharted": 39,
         "farflung": 4
       },
       "hints": {
-        "answerCount": 71,
+        "answerCount": 72,
         "farflungCount": 4,
         "initials": [
           "A",
@@ -758,176 +771,253 @@
         {
           "code": "ESP",
           "name": "Spain",
-          "share": 0.179,
+          "share": 0.147,
           "tier": "tourist"
         },
         {
           "code": "USA",
           "name": "United States",
-          "share": 0.126,
+          "share": 0.103,
           "tier": "traveller"
         },
         {
           "code": "CAN",
           "name": "Canada",
-          "share": 0.112,
+          "share": 0.092,
           "tier": "traveller"
         },
         {
           "code": "SMR",
           "name": "San Marino",
-          "share": 0.067,
+          "share": 0.055,
           "tier": "wayfarer"
         },
         {
           "code": "MCO",
           "name": "Monaco",
-          "share": 0.056,
+          "share": 0.046,
           "tier": "wayfarer"
         },
         {
           "code": "CHE",
           "name": "Switzerland",
-          "share": 0.05,
+          "share": 0.041,
           "tier": "wayfarer"
         },
         {
           "code": "AND",
           "name": "Andorra",
-          "share": 0.045,
+          "share": 0.037,
           "tier": "wayfarer"
         },
         {
           "code": "ITA",
           "name": "Italy",
-          "share": 0.045,
+          "share": 0.037,
           "tier": "wayfarer"
         },
         {
           "code": "PAN",
           "name": "Panama",
-          "share": 0.039,
+          "share": 0.032,
           "tier": "wayfarer"
         },
         {
           "code": "AUT",
           "name": "Austria",
-          "share": 0.034,
+          "share": 0.028,
           "tier": "wayfarer"
         },
         {
           "code": "BLZ",
           "name": "Belize",
-          "share": 0.031,
+          "share": 0.025,
           "tier": "wayfarer"
         },
         {
           "code": "NLD",
           "name": "Netherlands",
-          "share": 0.028,
+          "share": 0.023,
           "tier": "wayfarer"
         },
         {
           "code": "PRT",
           "name": "Portugal",
-          "share": 0.028,
+          "share": 0.023,
           "tier": "wayfarer"
         },
         {
           "code": "POL",
           "name": "Poland",
-          "share": 0.025,
+          "share": 0.021,
           "tier": "wayfarer"
         },
         {
           "code": "ZAF",
           "name": "South Africa",
-          "share": 0.022,
-          "tier": "wayfarer"
+          "share": 0.018,
+          "tier": "uncharted"
         },
         {
           "code": "HUN",
           "name": "Hungary",
-          "share": 0.02,
+          "share": 0.016,
+          "tier": "uncharted"
+        },
+        {
+          "code": "ALB",
+          "name": "Albania",
+          "share": 0.015,
+          "tier": "uncharted"
+        },
+        {
+          "code": "BEL",
+          "name": "Belgium",
+          "share": 0.015,
+          "tier": "uncharted"
+        },
+        {
+          "code": "BLR",
+          "name": "Belarus",
+          "share": 0.015,
+          "tier": "uncharted"
+        },
+        {
+          "code": "CHL",
+          "name": "Chile",
+          "share": 0.015,
+          "tier": "uncharted"
+        },
+        {
+          "code": "DNK",
+          "name": "Denmark",
+          "share": 0.015,
+          "tier": "uncharted"
+        },
+        {
+          "code": "GUY",
+          "name": "Guyana",
+          "share": 0.015,
+          "tier": "uncharted"
+        },
+        {
+          "code": "HRV",
+          "name": "Croatia",
+          "share": 0.015,
+          "tier": "uncharted"
+        },
+        {
+          "code": "IRL",
+          "name": "Ireland",
+          "share": 0.015,
+          "tier": "uncharted"
+        },
+        {
+          "code": "JAM",
+          "name": "Jamaica",
+          "share": 0.015,
+          "tier": "uncharted"
+        },
+        {
+          "code": "LTU",
+          "name": "Lithuania",
+          "share": 0.015,
+          "tier": "uncharted"
+        },
+        {
+          "code": "SWE",
+          "name": "Sweden",
+          "share": 0.015,
+          "tier": "uncharted"
+        },
+        {
+          "code": "VEN",
+          "name": "Venezuela",
+          "share": 0.015,
           "tier": "uncharted"
         },
         {
           "code": "CZE",
           "name": "Czechia",
-          "share": 0.017,
-          "tier": "uncharted"
+          "share": 0.014,
+          "tier": "farflung"
         },
         {
           "code": "ROU",
           "name": "Romania",
-          "share": 0.014,
+          "share": 0.011,
           "tier": "farflung"
         },
         {
           "code": "MLT",
           "name": "Malta",
-          "share": 0.013,
+          "share": 0.01,
           "tier": "farflung"
         },
         {
           "code": "SVK",
           "name": "Slovakia",
-          "share": 0.013,
+          "share": 0.01,
           "tier": "farflung"
         },
         {
           "code": "MUS",
           "name": "Mauritius",
-          "share": 0.01,
+          "share": 0.008,
           "tier": "farflung"
         },
         {
           "code": "VCT",
           "name": "Saint Vincent and the Grenadines",
-          "share": 0.008,
+          "share": 0.007,
           "tier": "farflung"
         },
         {
           "code": "ZWE",
           "name": "Zimbabwe",
-          "share": 0.008,
+          "share": 0.007,
           "tier": "farflung"
         },
         {
           "code": "SYC",
           "name": "Seychelles",
-          "share": 0.007,
+          "share": 0.006,
           "tier": "farflung"
         },
         {
           "code": "SUR",
           "name": "Suriname",
-          "share": 0.006,
+          "share": 0.005,
           "tier": "farflung"
         }
       ],
       "tiers": {
         "tourist": 1,
         "traveller": 2,
-        "wayfarer": 12,
-        "uncharted": 2,
-        "farflung": 8
+        "wayfarer": 11,
+        "uncharted": 14,
+        "farflung": 9
       },
       "hints": {
-        "answerCount": 25,
-        "farflungCount": 8,
+        "answerCount": 37,
+        "farflungCount": 9,
         "initials": [
           "A",
           "B",
           "C",
+          "D",
+          "G",
           "H",
           "I",
+          "J",
+          "L",
           "M",
           "N",
           "P",
           "R",
           "S",
           "U",
+          "V",
           "Z"
         ],
         "topHint": {

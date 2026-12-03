@@ -1149,6 +1149,12 @@
           "tier": "farflung"
         },
         {
+          "code": "CRI",
+          "name": "Costa Rica",
+          "share": 0.002,
+          "tier": "uncharted"
+        },
+        {
           "code": "ESP",
           "name": "Spain",
           "share": 0.001,
@@ -1165,11 +1171,11 @@
         "tourist": 1,
         "traveller": 3,
         "wayfarer": 5,
-        "uncharted": 3,
+        "uncharted": 4,
         "farflung": 4
       },
       "hints": {
-        "answerCount": 16,
+        "answerCount": 17,
         "farflungCount": 4,
         "initials": [
           "C",

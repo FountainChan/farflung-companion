@@ -956,13 +956,13 @@
         {
           "code": "JPN",
           "name": "Japan",
-          "share": 0.463,
+          "share": 0.462,
           "tier": "tourist"
         },
         {
           "code": "TWN",
           "name": "Taiwan",
-          "share": 0.139,
+          "share": 0.138,
           "tier": "traveller"
         },
         {
@@ -1020,6 +1020,12 @@
           "tier": "farflung"
         },
         {
+          "code": "ITA",
+          "name": "Italy",
+          "share": 0.002,
+          "tier": "uncharted"
+        },
+        {
           "code": "AUS",
           "name": "Australia",
           "share": 0.001,
@@ -1036,11 +1042,11 @@
         "tourist": 1,
         "traveller": 2,
         "wayfarer": 4,
-        "uncharted": 3,
+        "uncharted": 4,
         "farflung": 3
       },
       "hints": {
-        "answerCount": 13,
+        "answerCount": 14,
         "farflungCount": 3,
         "initials": [
           "A",

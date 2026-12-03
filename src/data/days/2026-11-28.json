@@ -772,7 +772,7 @@
         {
           "code": "MMR",
           "name": "Myanmar",
-          "share": 0.084,
+          "share": 0.083,
           "tier": "traveller"
         },
         {
@@ -784,7 +784,7 @@
         {
           "code": "ARG",
           "name": "Argentina",
-          "share": 0.025,
+          "share": 0.024,
           "tier": "wayfarer"
         },
         {
@@ -904,7 +904,7 @@
         {
           "code": "BRA",
           "name": "Brazil",
-          "share": 0.021,
+          "share": 0.02,
           "tier": "wayfarer"
         },
         {
@@ -1082,6 +1082,12 @@
           "tier": "uncharted"
         },
         {
+          "code": "AUS",
+          "name": "Australia",
+          "share": 0.003,
+          "tier": "uncharted"
+        },
+        {
           "code": "BLZ",
           "name": "Belize",
           "share": 0.003,
@@ -1134,11 +1140,11 @@
         "tourist": 1,
         "traveller": 3,
         "wayfarer": 22,
-        "uncharted": 34,
+        "uncharted": 35,
         "farflung": 3
       },
       "hints": {
-        "answerCount": 63,
+        "answerCount": 64,
         "farflungCount": 3,
         "initials": [
           "A",
