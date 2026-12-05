@@ -4,9 +4,9 @@
   "prompts": [
     {
       "id": "rainbow-mountains",
-      "text": "Pin a country with naturally rainbow-striped mountains (Hills and canyons included; not mines, mounds or sea cliffs)",
+      "text": "Pin a country with naturally rainbow-striped mountains (Hills, canyons and mounds included; not mines or sea cliffs)",
       "accepts": "country",
-      "note": "Natural mineral strata stripe mountains, hills and canyons worldwide. Mauritius's low clay mounds and mined hills do not count.",
+      "note": "Natural mineral strata stripe mountains, hills, canyons and coloured earth mounds worldwide; mined hills and sea cliffs do not count.",
       "gems": [
         "DNK",
         "KGZ",
@@ -17,55 +17,55 @@
         {
           "code": "PER",
           "name": "Peru",
-          "share": 0.24,
+          "share": 0.235,
           "tier": "tourist"
         },
         {
           "code": "CHN",
           "name": "China",
-          "share": 0.15,
+          "share": 0.147,
           "tier": "traveller"
         },
         {
           "code": "ARG",
           "name": "Argentina",
-          "share": 0.098,
+          "share": 0.096,
           "tier": "traveller"
         },
         {
           "code": "USA",
           "name": "United States",
-          "share": 0.086,
+          "share": 0.084,
           "tier": "traveller"
         },
         {
           "code": "ISL",
           "name": "Iceland",
-          "share": 0.054,
+          "share": 0.053,
           "tier": "wayfarer"
         },
         {
           "code": "CHL",
           "name": "Chile",
-          "share": 0.044,
+          "share": 0.043,
           "tier": "wayfarer"
         },
         {
           "code": "BOL",
           "name": "Bolivia",
-          "share": 0.036,
+          "share": 0.035,
           "tier": "wayfarer"
         },
         {
           "code": "CAN",
           "name": "Canada",
-          "share": 0.032,
+          "share": 0.031,
           "tier": "wayfarer"
         },
         {
           "code": "AUS",
           "name": "Australia",
-          "share": 0.028,
+          "share": 0.027,
           "tier": "wayfarer"
         },
         {
@@ -125,7 +125,7 @@
         {
           "code": "IDN",
           "name": "Indonesia",
-          "share": 0.012,
+          "share": 0.011,
           "tier": "uncharted"
         },
         {
@@ -137,7 +137,19 @@
         {
           "code": "ESP",
           "name": "Spain",
-          "share": 0.011,
+          "share": 0.01,
+          "tier": "uncharted"
+        },
+        {
+          "code": "JOR",
+          "name": "Jordan",
+          "share": 0.01,
+          "tier": "uncharted"
+        },
+        {
+          "code": "MUS",
+          "name": "Mauritius",
+          "share": 0.01,
           "tier": "uncharted"
         },
         {
@@ -149,13 +161,13 @@
         {
           "code": "KEN",
           "name": "Kenya",
-          "share": 0.01,
+          "share": 0.009,
           "tier": "uncharted"
         },
         {
           "code": "DNK",
           "name": "Denmark",
-          "share": 0.009,
+          "share": 0.008,
           "tier": "farflung"
         },
         {
@@ -175,11 +187,11 @@
         "tourist": 1,
         "traveller": 3,
         "wayfarer": 8,
-        "uncharted": 11,
+        "uncharted": 13,
         "farflung": 3
       },
       "hints": {
-        "answerCount": 26,
+        "answerCount": 28,
         "farflungCount": 3,
         "initials": [
           "A",
@@ -189,6 +201,7 @@
           "E",
           "G",
           "I",
+          "J",
           "K",
           "M",
           "N",
@@ -603,7 +616,7 @@
       "id": "newspapers-founded-before-eighteen-hundred",
       "text": "Pin a country with a newspaper founded before 1800 that is still published today (Official gazettes and digital editions included)",
       "accepts": "country",
-      "note": "Official gazettes and merged or digital titles count. France's oldest survivor is Le Figaro (1826); Russia's 1702 paper closed in 1917.",
+      "note": "Official gazettes and merged, revived or digital titles count. France's oldest survivor is Le Figaro (1826).",
       "gems": [
         "DNK",
         "NOR"
@@ -613,85 +626,103 @@
         {
           "code": "GBR",
           "name": "United Kingdom",
-          "share": 0.255,
+          "share": 0.247,
           "tier": "tourist"
         },
         {
           "code": "USA",
           "name": "United States",
-          "share": 0.165,
+          "share": 0.16,
           "tier": "traveller"
         },
         {
           "code": "DEU",
           "name": "Germany",
-          "share": 0.12,
+          "share": 0.116,
           "tier": "traveller"
         },
         {
           "code": "ITA",
           "name": "Italy",
-          "share": 0.1,
+          "share": 0.097,
           "tier": "traveller"
         },
         {
           "code": "CAN",
           "name": "Canada",
-          "share": 0.075,
+          "share": 0.073,
           "tier": "wayfarer"
         },
         {
           "code": "NLD",
           "name": "Netherlands",
-          "share": 0.062,
+          "share": 0.06,
           "tier": "wayfarer"
         },
         {
           "code": "SWE",
           "name": "Sweden",
-          "share": 0.051,
+          "share": 0.049,
           "tier": "wayfarer"
         },
         {
           "code": "AUT",
           "name": "Austria",
-          "share": 0.041,
+          "share": 0.04,
           "tier": "wayfarer"
         },
         {
           "code": "ESP",
           "name": "Spain",
-          "share": 0.034,
+          "share": 0.033,
           "tier": "wayfarer"
         },
         {
           "code": "CHE",
           "name": "Switzerland",
-          "share": 0.028,
+          "share": 0.027,
           "tier": "wayfarer"
         },
         {
           "code": "IRL",
           "name": "Ireland",
-          "share": 0.019,
+          "share": 0.018,
           "tier": "uncharted"
         },
         {
           "code": "PRT",
           "name": "Portugal",
-          "share": 0.018,
+          "share": 0.017,
           "tier": "uncharted"
         },
         {
           "code": "DNK",
           "name": "Denmark",
-          "share": 0.017,
+          "share": 0.016,
           "tier": "farflung"
         },
         {
           "code": "NOR",
           "name": "Norway",
-          "share": 0.016,
+          "share": 0.015,
+          "tier": "farflung"
+        },
+        {
+          "code": "RUS",
+          "name": "Russia",
+          "share": 0.012,
+          "tier": "farflung"
+        },
+        {
+          "code": "IND",
+          "name": "India",
+          "share": 0.01,
+          "tier": "farflung"
+        },
+        {
+          "code": "JAM",
+          "name": "Jamaica",
+          "share": 0.009,
           "tier": "farflung"
         }
       ],
@@ -700,19 +731,21 @@
         "traveller": 3,
         "wayfarer": 6,
         "uncharted": 2,
-        "farflung": 2
+        "farflung": 5
       },
       "hints": {
-        "answerCount": 14,
-        "farflungCount": 2,
+        "answerCount": 17,
+        "farflungCount": 5,
         "initials": [
           "A",
           "C",
           "D",
           "G",
           "I",
+          "J",
           "N",
           "P",
+          "R",
           "S",
           "U"
         ],
@@ -728,14 +761,15 @@
       "accepts": "country",
       "note": "Current English short names on the map only, so seven countries count. Jersey is a Crown Dependency and does not count for the UK.",
       "gems": [
-        "DJI"
+        "DJI",
+        "AZE"
       ],
       "gemNote": null,
       "answers": [
         {
           "code": "JPN",
           "name": "Japan",
-          "share": 0.52,
+          "share": 0.534,
           "tier": "tourist"
         },
         {
@@ -753,13 +787,7 @@
         {
           "code": "FJI",
           "name": "Fiji",
-          "share": 0.065,
-          "tier": "wayfarer"
-        },
-        {
-          "code": "AZE",
-          "name": "Azerbaijan",
-          "share": 0.038,
+          "share": 0.08,
           "tier": "wayfarer"
         },
         {
@@ -773,18 +801,24 @@
           "name": "Djibouti",
           "share": 0.01,
           "tier": "farflung"
+        },
+        {
+          "code": "AZE",
+          "name": "Azerbaijan",
+          "share": 0.009,
+          "tier": "farflung"
         }
       ],
       "tiers": {
         "tourist": 1,
         "traveller": 2,
-        "wayfarer": 2,
+        "wayfarer": 1,
         "uncharted": 1,
-        "farflung": 1
+        "farflung": 2
       },
       "hints": {
         "answerCount": 7,
-        "farflungCount": 1,
+        "farflungCount": 2,
         "initials": [
           "A",
           "D",
