@@ -1,11 +1,11 @@
 {
   "source": "https://farflung.game/days/1/index.json",
   "origin": "https://farflung.game",
-  "fetchedAt": "2026-12-05T04:34:17.206Z",
-  "dataThrough": "2026-12-05",
+  "fetchedAt": "2026-12-06T04:07:21.660Z",
+  "dataThrough": "2026-12-06",
   "daysTotal": 63,
-  "daysSkippedFutureOrRecent": 1,
-  "daysWritten": 62,
+  "daysSkippedFutureOrRecent": 0,
+  "daysWritten": 63,
   "firstDay": "2026-10-05",
   "errors": []
 }
