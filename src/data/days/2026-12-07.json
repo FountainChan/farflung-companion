@@ -6,9 +6,10 @@
       "id": "sahara",
       "text": "Pin a country the Sahara reaches into",
       "accepts": "country",
-      "note": "Eleven countries. Western Sahara, almost all desert, is disputed ground and takes no pin.",
+      "note": "Eleven countries. Some maps draw the Sahara's eastern edge into Eritrea's far north. Western Sahara is disputed ground and takes no pin.",
       "gems": [
-        "ERI"
+        "ERI",
+        "MRT"
       ],
       "gemNote": null,
       "answers": [
@@ -70,7 +71,7 @@
           "code": "MRT",
           "name": "Mauritania",
           "share": 0.014,
-          "tier": "uncharted"
+          "tier": "farflung"
         },
         {
           "code": "ERI",
@@ -83,12 +84,12 @@
         "tourist": 1,
         "traveller": 3,
         "wayfarer": 3,
-        "uncharted": 3,
-        "farflung": 1
+        "uncharted": 2,
+        "farflung": 2
       },
       "hints": {
         "answerCount": 11,
-        "farflungCount": 1,
+        "farflungCount": 2,
         "initials": [
           "A",
           "C",
