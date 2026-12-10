@@ -1000,7 +1000,7 @@
         {
           "code": "GBR",
           "name": "United Kingdom",
-          "share": 0.166,
+          "share": 0.165,
           "tier": "tourist"
         },
         {
@@ -1232,6 +1232,12 @@
           "tier": "uncharted"
         },
         {
+          "code": "MAR",
+          "name": "Morocco",
+          "share": 0.003,
+          "tier": "farflung"
+        },
+        {
           "code": "MKD",
           "name": "North Macedonia",
           "share": 0.003,
@@ -1273,11 +1279,11 @@
         "traveller": 2,
         "wayfarer": 14,
         "uncharted": 25,
-        "farflung": 3
+        "farflung": 4
       },
       "hints": {
-        "answerCount": 45,
-        "farflungCount": 3,
+        "answerCount": 46,
+        "farflungCount": 4,
         "initials": [
           "A",
           "B",
