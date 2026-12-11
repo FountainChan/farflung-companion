@@ -17,19 +17,19 @@
         {
           "code": "USA",
           "name": "United States",
-          "share": 0.121,
+          "share": 0.12,
           "tier": "tourist"
         },
         {
           "code": "AUS",
           "name": "Australia",
-          "share": 0.095,
+          "share": 0.094,
           "tier": "traveller"
         },
         {
           "code": "CAN",
           "name": "Canada",
-          "share": 0.087,
+          "share": 0.086,
           "tier": "traveller"
         },
         {
@@ -53,7 +53,7 @@
         {
           "code": "CHN",
           "name": "China",
-          "share": 0.041,
+          "share": 0.04,
           "tier": "wayfarer"
         },
         {
@@ -131,7 +131,7 @@
         {
           "code": "GBR",
           "name": "United Kingdom",
-          "share": 0.014,
+          "share": 0.013,
           "tier": "uncharted"
         },
         {
@@ -156,6 +156,12 @@
           "code": "TZA",
           "name": "Tanzania",
           "share": 0.009,
+          "tier": "uncharted"
+        },
+        {
+          "code": "EGY",
+          "name": "Egypt",
+          "share": 0.008,
           "tier": "uncharted"
         },
         {
@@ -301,11 +307,11 @@
         "tourist": 1,
         "traveller": 3,
         "wayfarer": 15,
-        "uncharted": 25,
+        "uncharted": 26,
         "farflung": 3
       },
       "hints": {
-        "answerCount": 47,
+        "answerCount": 48,
         "farflungCount": 3,
         "initials": [
           "A",
@@ -1000,31 +1006,31 @@
         {
           "code": "GBR",
           "name": "United Kingdom",
-          "share": 0.165,
+          "share": 0.163,
           "tier": "tourist"
         },
         {
           "code": "EGY",
           "name": "Egypt",
-          "share": 0.091,
+          "share": 0.089,
           "tier": "traveller"
         },
         {
           "code": "MEX",
           "name": "Mexico",
-          "share": 0.085,
+          "share": 0.084,
           "tier": "traveller"
         },
         {
           "code": "PER",
           "name": "Peru",
-          "share": 0.082,
+          "share": 0.081,
           "tier": "wayfarer"
         },
         {
           "code": "CHN",
           "name": "China",
-          "share": 0.054,
+          "share": 0.053,
           "tier": "wayfarer"
         },
         {
@@ -1036,19 +1042,19 @@
         {
           "code": "ITA",
           "name": "Italy",
-          "share": 0.039,
+          "share": 0.038,
           "tier": "wayfarer"
         },
         {
           "code": "IND",
           "name": "India",
-          "share": 0.035,
+          "share": 0.034,
           "tier": "wayfarer"
         },
         {
           "code": "IRL",
           "name": "Ireland",
-          "share": 0.031,
+          "share": 0.03,
           "tier": "wayfarer"
         },
         {
@@ -1114,19 +1120,19 @@
         {
           "code": "GTM",
           "name": "Guatemala",
-          "share": 0.013,
+          "share": 0.012,
           "tier": "uncharted"
         },
         {
           "code": "BOL",
           "name": "Bolivia",
-          "share": 0.012,
+          "share": 0.011,
           "tier": "uncharted"
         },
         {
           "code": "PRT",
           "name": "Portugal",
-          "share": 0.011,
+          "share": 0.01,
           "tier": "uncharted"
         },
         {
@@ -1202,6 +1208,12 @@
           "tier": "uncharted"
         },
         {
+          "code": "POL",
+          "name": "Poland",
+          "share": 0.005,
+          "tier": "uncharted"
+        },
+        {
           "code": "ARM",
           "name": "Armenia",
           "share": 0.005,
@@ -1232,6 +1244,12 @@
           "tier": "uncharted"
         },
         {
+          "code": "BGR",
+          "name": "Bulgaria",
+          "share": 0.004,
+          "tier": "uncharted"
+        },
+        {
           "code": "MAR",
           "name": "Morocco",
           "share": 0.003,
@@ -1240,6 +1258,12 @@
         {
           "code": "MKD",
           "name": "North Macedonia",
+          "share": 0.003,
+          "tier": "uncharted"
+        },
+        {
+          "code": "SAU",
+          "name": "Saudi Arabia",
           "share": 0.003,
           "tier": "uncharted"
         },
@@ -1278,11 +1302,11 @@
         "tourist": 1,
         "traveller": 2,
         "wayfarer": 14,
-        "uncharted": 25,
+        "uncharted": 28,
         "farflung": 4
       },
       "hints": {
-        "answerCount": 46,
+        "answerCount": 49,
         "farflungCount": 4,
         "initials": [
           "A",

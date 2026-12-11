@@ -552,49 +552,49 @@
         {
           "code": "COL",
           "name": "Colombia",
-          "share": 0.159,
+          "share": 0.156,
           "tier": "tourist"
         },
         {
           "code": "BOL",
           "name": "Bolivia",
-          "share": 0.118,
+          "share": 0.115,
           "tier": "traveller"
         },
         {
           "code": "GBR",
           "name": "United Kingdom",
-          "share": 0.093,
+          "share": 0.091,
           "tier": "traveller"
         },
         {
           "code": "USA",
           "name": "United States",
-          "share": 0.076,
+          "share": 0.075,
           "tier": "wayfarer"
         },
         {
           "code": "BRA",
           "name": "Brazil",
-          "share": 0.063,
+          "share": 0.062,
           "tier": "wayfarer"
         },
         {
           "code": "MEX",
           "name": "Mexico",
-          "share": 0.061,
+          "share": 0.06,
           "tier": "wayfarer"
         },
         {
           "code": "FRA",
           "name": "France",
-          "share": 0.047,
+          "share": 0.046,
           "tier": "wayfarer"
         },
         {
           "code": "TWN",
           "name": "Taiwan",
-          "share": 0.045,
+          "share": 0.044,
           "tier": "wayfarer"
         },
         {
@@ -606,13 +606,13 @@
         {
           "code": "VEN",
           "name": "Venezuela",
-          "share": 0.038,
+          "share": 0.037,
           "tier": "wayfarer"
         },
         {
           "code": "TUR",
           "name": "Türkiye",
-          "share": 0.036,
+          "share": 0.035,
           "tier": "wayfarer"
         },
         {
@@ -664,6 +664,12 @@
           "tier": "uncharted"
         },
         {
+          "code": "ESP",
+          "name": "Spain",
+          "share": 0.013,
+          "tier": "uncharted"
+        },
+        {
           "code": "BEL",
           "name": "Belgium",
           "share": 0.012,
@@ -672,7 +678,7 @@
         {
           "code": "ISR",
           "name": "Israel",
-          "share": 0.012,
+          "share": 0.011,
           "tier": "farflung"
         },
         {
@@ -680,6 +686,12 @@
           "name": "Algeria",
           "share": 0.011,
           "tier": "farflung"
+        },
+        {
+          "code": "CZE",
+          "name": "Czechia",
+          "share": 0.008,
+          "tier": "uncharted"
         },
         {
           "code": "SMR",
@@ -692,11 +704,11 @@
         "tourist": 1,
         "traveller": 2,
         "wayfarer": 13,
-        "uncharted": 4,
+        "uncharted": 6,
         "farflung": 3
       },
       "hints": {
-        "answerCount": 23,
+        "answerCount": 25,
         "farflungCount": 3,
         "initials": [
           "A",

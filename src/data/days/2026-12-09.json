@@ -331,7 +331,7 @@
       "id": "dday-normandy-allies",
       "text": "Pin a country whose armed forces fought in the D-Day Normandy landings (Allied nations represented on 6 June 1944)",
       "accepts": "country",
-      "note": "Seventeen Allied nations fought on 6 June 1944, including Denmark, Luxembourg, South Africa and Zimbabwe as close calls.",
+      "note": "Eighteen Allied nations fought on 6 June 1944, including Denmark, India, Luxembourg, South Africa and Zimbabwe as close calls.",
       "gems": [
         "GRC",
         "ZWE",
@@ -342,19 +342,19 @@
         {
           "code": "USA",
           "name": "United States",
-          "share": 0.364,
+          "share": 0.362,
           "tier": "tourist"
         },
         {
           "code": "GBR",
           "name": "United Kingdom",
-          "share": 0.171,
+          "share": 0.17,
           "tier": "traveller"
         },
         {
           "code": "FRA",
           "name": "France",
-          "share": 0.099,
+          "share": 0.098,
           "tier": "traveller"
         },
         {
@@ -366,19 +366,19 @@
         {
           "code": "POL",
           "name": "Poland",
-          "share": 0.07,
+          "share": 0.069,
           "tier": "wayfarer"
         },
         {
           "code": "NZL",
           "name": "New Zealand",
-          "share": 0.039,
+          "share": 0.038,
           "tier": "wayfarer"
         },
         {
           "code": "NLD",
           "name": "Netherlands",
-          "share": 0.037,
+          "share": 0.036,
           "tier": "wayfarer"
         },
         {
@@ -402,7 +402,7 @@
         {
           "code": "NOR",
           "name": "Norway",
-          "share": 0.014,
+          "share": 0.013,
           "tier": "uncharted"
         },
         {
@@ -421,6 +421,12 @@
           "code": "SVK",
           "name": "Slovakia",
           "share": 0.007,
+          "tier": "uncharted"
+        },
+        {
+          "code": "IND",
+          "name": "India",
+          "share": 0.006,
           "tier": "uncharted"
         },
         {
@@ -446,11 +452,11 @@
         "tourist": 1,
         "traveller": 3,
         "wayfarer": 5,
-        "uncharted": 5,
+        "uncharted": 6,
         "farflung": 3
       },
       "hints": {
-        "answerCount": 17,
+        "answerCount": 18,
         "farflungCount": 3,
         "initials": [
           "A",
@@ -459,6 +465,7 @@
           "D",
           "F",
           "G",
+          "I",
           "L",
           "N",
           "P",
