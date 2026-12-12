@@ -6,7 +6,7 @@
       "id": "nato",
       "text": "Pin a country that is a current or former member of NATO",
       "accepts": "country",
-      "note": "Thirty-two members, Sweden latest in 2024; no ally has ever left the treaty. Ukraine, Georgia and Bosnia and Herzegovina are aspirants.",
+      "note": "NATO has 32 members. Sweden was the latest to join, in 2024, and no member has ever left. Ukraine, Georgia and Bosnia and Herzegovina have said they want to join.",
       "gems": [
         "MNE",
         "MKD",
@@ -711,7 +711,7 @@
       "id": "wild-arctic-foxes",
       "text": "Pin a country where Arctic foxes live in the wild",
       "accepts": "country",
-      "note": "Eight Arctic countries hold wild Arctic foxes; Denmark counts for Greenland. Stray vagrants and fur-farm escapees do not count.",
+      "note": "Wild Arctic foxes live in eight Arctic countries. Denmark counts for Greenland. Strays and foxes that escaped from fur farms don't count.",
       "gems": [
         "DNK"
       ],
