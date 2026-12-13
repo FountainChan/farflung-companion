@@ -17,19 +17,19 @@
         {
           "code": "ISL",
           "name": "Iceland",
-          "share": 0.157,
+          "share": 0.156,
           "tier": "tourist"
         },
         {
           "code": "NOR",
           "name": "Norway",
-          "share": 0.093,
+          "share": 0.092,
           "tier": "traveller"
         },
         {
           "code": "CAN",
           "name": "Canada",
-          "share": 0.088,
+          "share": 0.087,
           "tier": "traveller"
         },
         {
@@ -89,13 +89,13 @@
         {
           "code": "CHN",
           "name": "China",
-          "share": 0.022,
+          "share": 0.021,
           "tier": "wayfarer"
         },
         {
           "code": "ITA",
           "name": "Italy",
-          "share": 0.022,
+          "share": 0.021,
           "tier": "wayfarer"
         },
         {
@@ -125,7 +125,7 @@
         {
           "code": "PER",
           "name": "Peru",
-          "share": 0.021,
+          "share": 0.02,
           "tier": "wayfarer"
         },
         {
@@ -149,7 +149,7 @@
         {
           "code": "TZA",
           "name": "Tanzania",
-          "share": 0.02,
+          "share": 0.019,
           "tier": "uncharted"
         },
         {
@@ -219,6 +219,12 @@
           "tier": "uncharted"
         },
         {
+          "code": "SVN",
+          "name": "Slovenia",
+          "share": 0.003,
+          "tier": "uncharted"
+        },
+        {
           "code": "AFG",
           "name": "Afghanistan",
           "share": 0.003,
@@ -279,6 +285,12 @@
           "tier": "uncharted"
         },
         {
+          "code": "BGR",
+          "name": "Bulgaria",
+          "share": 0.002,
+          "tier": "uncharted"
+        },
+        {
           "code": "IDN",
           "name": "Indonesia",
           "share": 0.001,
@@ -301,11 +313,11 @@
         "tourist": 1,
         "traveller": 3,
         "wayfarer": 18,
-        "uncharted": 22,
+        "uncharted": 24,
         "farflung": 3
       },
       "hints": {
-        "answerCount": 47,
+        "answerCount": 49,
         "farflungCount": 3,
         "initials": [
           "A",
@@ -666,67 +678,73 @@
         {
           "code": "IRN",
           "name": "Iran",
-          "share": 0.186,
+          "share": 0.179,
           "tier": "tourist"
         },
         {
           "code": "IRQ",
           "name": "Iraq",
-          "share": 0.107,
+          "share": 0.104,
           "tier": "traveller"
         },
         {
           "code": "TUR",
           "name": "Türkiye",
-          "share": 0.098,
+          "share": 0.094,
           "tier": "traveller"
         },
         {
           "code": "EGY",
           "name": "Egypt",
-          "share": 0.083,
+          "share": 0.08,
           "tier": "wayfarer"
         },
         {
           "code": "GRC",
           "name": "Greece",
-          "share": 0.059,
+          "share": 0.057,
           "tier": "wayfarer"
         },
         {
           "code": "SYR",
           "name": "Syria",
-          "share": 0.047,
+          "share": 0.045,
           "tier": "wayfarer"
         },
         {
           "code": "AFG",
           "name": "Afghanistan",
-          "share": 0.039,
+          "share": 0.038,
           "tier": "wayfarer"
         },
         {
           "code": "PAK",
           "name": "Pakistan",
-          "share": 0.035,
+          "share": 0.034,
           "tier": "wayfarer"
         },
         {
           "code": "ISR",
           "name": "Israel",
-          "share": 0.031,
+          "share": 0.03,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "IND",
+          "name": "India",
+          "share": 0.028,
           "tier": "wayfarer"
         },
         {
           "code": "LBN",
           "name": "Lebanon",
-          "share": 0.028,
+          "share": 0.027,
           "tier": "wayfarer"
         },
         {
           "code": "JOR",
           "name": "Jordan",
-          "share": 0.026,
+          "share": 0.025,
           "tier": "wayfarer"
         },
         {
@@ -762,31 +780,31 @@
         {
           "code": "TKM",
           "name": "Turkmenistan",
-          "share": 0.021,
+          "share": 0.02,
           "tier": "wayfarer"
         },
         {
           "code": "GEO",
           "name": "Georgia",
-          "share": 0.018,
+          "share": 0.017,
           "tier": "uncharted"
         },
         {
           "code": "LBY",
           "name": "Libya",
-          "share": 0.016,
+          "share": 0.015,
           "tier": "uncharted"
         },
         {
           "code": "BGR",
           "name": "Bulgaria",
-          "share": 0.014,
+          "share": 0.013,
           "tier": "uncharted"
         },
         {
           "code": "TJK",
           "name": "Tajikistan",
-          "share": 0.012,
+          "share": 0.011,
           "tier": "uncharted"
         },
         {
@@ -817,6 +835,12 @@
           "code": "BHR",
           "name": "Bahrain",
           "share": 0.007,
+          "tier": "uncharted"
+        },
+        {
+          "code": "QAT",
+          "name": "Qatar",
+          "share": 0.006,
           "tier": "uncharted"
         },
         {
@@ -859,12 +883,12 @@
       "tiers": {
         "tourist": 1,
         "traveller": 2,
-        "wayfarer": 14,
-        "uncharted": 12,
+        "wayfarer": 15,
+        "uncharted": 13,
         "farflung": 3
       },
       "hints": {
-        "answerCount": 32,
+        "answerCount": 34,
         "farflungCount": 3,
         "initials": [
           "A",
@@ -879,6 +903,7 @@
           "N",
           "O",
           "P",
+          "Q",
           "R",
           "S",
           "T",

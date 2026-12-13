@@ -541,7 +541,7 @@
       "id": "urban-cable-car-transit",
       "text": "Pin a country where an aerial cable car runs as urban public transit (Commuter transit lines, not ski lifts or tourist-only rides)",
       "accepts": "country",
-      "note": "Active municipal, campus or transit-integrated commuter cable cars count, including Zagreb; Russia counts as a storm-outage exception.",
+      "note": "Active municipal, campus or transit-integrated cable cars count, plus upheld close calls for suspended, trial-run, rural public and urban sightseeing-transit lines.",
       "gems": [
         "SMR",
         "ISR",
@@ -552,145 +552,193 @@
         {
           "code": "COL",
           "name": "Colombia",
-          "share": 0.156,
+          "share": 0.139,
           "tier": "tourist"
         },
         {
           "code": "BOL",
           "name": "Bolivia",
-          "share": 0.115,
+          "share": 0.103,
           "tier": "traveller"
         },
         {
           "code": "GBR",
           "name": "United Kingdom",
-          "share": 0.091,
+          "share": 0.082,
           "tier": "traveller"
         },
         {
           "code": "USA",
           "name": "United States",
-          "share": 0.075,
+          "share": 0.067,
           "tier": "wayfarer"
         },
         {
           "code": "BRA",
           "name": "Brazil",
-          "share": 0.062,
+          "share": 0.055,
           "tier": "wayfarer"
         },
         {
           "code": "MEX",
           "name": "Mexico",
-          "share": 0.06,
+          "share": 0.053,
           "tier": "wayfarer"
         },
         {
           "code": "FRA",
           "name": "France",
-          "share": 0.046,
+          "share": 0.041,
           "tier": "wayfarer"
         },
         {
           "code": "TWN",
           "name": "Taiwan",
-          "share": 0.044,
+          "share": 0.039,
           "tier": "wayfarer"
         },
         {
           "code": "CHN",
           "name": "China",
-          "share": 0.041,
+          "share": 0.036,
           "tier": "wayfarer"
         },
         {
           "code": "VEN",
           "name": "Venezuela",
-          "share": 0.037,
+          "share": 0.033,
           "tier": "wayfarer"
         },
         {
           "code": "TUR",
           "name": "Türkiye",
-          "share": 0.035,
+          "share": 0.032,
           "tier": "wayfarer"
         },
         {
           "code": "CHE",
           "name": "Switzerland",
-          "share": 0.035,
+          "share": 0.031,
           "tier": "wayfarer"
         },
         {
           "code": "ITA",
           "name": "Italy",
-          "share": 0.033,
+          "share": 0.029,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "DEU",
+          "name": "Germany",
+          "share": 0.021,
           "tier": "wayfarer"
         },
         {
           "code": "ECU",
           "name": "Ecuador",
-          "share": 0.023,
+          "share": 0.021,
           "tier": "wayfarer"
         },
         {
           "code": "DOM",
           "name": "Dominican Republic",
-          "share": 0.023,
+          "share": 0.02,
           "tier": "wayfarer"
         },
         {
           "code": "GEO",
           "name": "Georgia",
-          "share": 0.022,
+          "share": 0.02,
           "tier": "wayfarer"
+        },
+        {
+          "code": "JPN",
+          "name": "Japan",
+          "share": 0.018,
+          "tier": "uncharted"
+        },
+        {
+          "code": "CHL",
+          "name": "Chile",
+          "share": 0.017,
+          "tier": "uncharted"
         },
         {
           "code": "POL",
           "name": "Poland",
-          "share": 0.017,
+          "share": 0.015,
+          "tier": "uncharted"
+        },
+        {
+          "code": "IND",
+          "name": "India",
+          "share": 0.014,
           "tier": "uncharted"
         },
         {
           "code": "RUS",
           "name": "Russia",
-          "share": 0.015,
+          "share": 0.013,
           "tier": "uncharted"
         },
         {
           "code": "HRV",
           "name": "Croatia",
-          "share": 0.014,
+          "share": 0.012,
           "tier": "uncharted"
         },
         {
           "code": "ESP",
           "name": "Spain",
-          "share": 0.013,
+          "share": 0.012,
+          "tier": "uncharted"
+        },
+        {
+          "code": "HUN",
+          "name": "Hungary",
+          "share": 0.011,
+          "tier": "uncharted"
+        },
+        {
+          "code": "BIH",
+          "name": "Bosnia and Herzegovina",
+          "share": 0.011,
           "tier": "uncharted"
         },
         {
           "code": "BEL",
           "name": "Belgium",
-          "share": 0.012,
+          "share": 0.011,
           "tier": "uncharted"
         },
         {
           "code": "ISR",
           "name": "Israel",
-          "share": 0.011,
+          "share": 0.01,
           "tier": "farflung"
         },
         {
           "code": "DZA",
           "name": "Algeria",
-          "share": 0.011,
+          "share": 0.01,
           "tier": "farflung"
+        },
+        {
+          "code": "IRL",
+          "name": "Ireland",
+          "share": 0.008,
+          "tier": "uncharted"
         },
         {
           "code": "CZE",
           "name": "Czechia",
-          "share": 0.008,
+          "share": 0.007,
+          "tier": "uncharted"
+        },
+        {
+          "code": "MDG",
+          "name": "Madagascar",
+          "share": 0.005,
           "tier": "uncharted"
         },
         {
@@ -703,12 +751,12 @@
       "tiers": {
         "tourist": 1,
         "traveller": 2,
-        "wayfarer": 13,
-        "uncharted": 6,
+        "wayfarer": 14,
+        "uncharted": 13,
         "farflung": 3
       },
       "hints": {
-        "answerCount": 25,
+        "answerCount": 33,
         "farflungCount": 3,
         "initials": [
           "A",
@@ -718,7 +766,9 @@
           "E",
           "F",
           "G",
+          "H",
           "I",
+          "J",
           "M",
           "P",
           "R",
