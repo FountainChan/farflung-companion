@@ -101,9 +101,9 @@
     },
     {
       "id": "ww2-neutral-throughout",
-      "text": "Pin a country that stayed neutral throughout the Second World War (Never declared war or suffered occupation, 1939 to 1945)",
+      "text": "Pin a country that stayed neutral throughout the Second World War (No war declaration or homeland occupation, 1939 to 1945)",
       "accepts": "country",
-      "note": "Eleven states stayed neutral without war declarations or occupation. Spain and Portugal count on mainland neutrality; Turkey and Argentina declared war in 1945.",
+      "note": "Eleven states avoided war declarations and homeland occupation. Portugal counts despite Timor's occupation; Spain stayed non-belligerent. Turkey declared war in 1945.",
       "gems": [
         "YEM",
         "BTN"

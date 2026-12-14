@@ -1,0 +1,849 @@
+{
+  "day": "2026-12-14",
+  "expedition": 71,
+  "prompts": [
+    {
+      "id": "megacity-countries",
+      "text": "Pin a country with a megacity of more than ten million people (Continuous urban area, UN or Demographia)",
+      "accepts": "country",
+      "note": "Twenty-six countries have an urban agglomeration past ten million people. France, Iran and South Africa count where wider continuous urban-area figures cross the mark.",
+      "gems": [
+        "AGO",
+        "COD",
+        "COL"
+      ],
+      "gemNote": null,
+      "answers": [
+        {
+          "code": "JPN",
+          "name": "Japan",
+          "share": 0.186,
+          "tier": "tourist"
+        },
+        {
+          "code": "CHN",
+          "name": "China",
+          "share": 0.112,
+          "tier": "traveller"
+        },
+        {
+          "code": "IND",
+          "name": "India",
+          "share": 0.106,
+          "tier": "traveller"
+        },
+        {
+          "code": "USA",
+          "name": "United States",
+          "share": 0.101,
+          "tier": "traveller"
+        },
+        {
+          "code": "BRA",
+          "name": "Brazil",
+          "share": 0.068,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "MEX",
+          "name": "Mexico",
+          "share": 0.046,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "GBR",
+          "name": "United Kingdom",
+          "share": 0.043,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "FRA",
+          "name": "France",
+          "share": 0.04,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "RUS",
+          "name": "Russia",
+          "share": 0.037,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "IDN",
+          "name": "Indonesia",
+          "share": 0.034,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "EGY",
+          "name": "Egypt",
+          "share": 0.031,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "KOR",
+          "name": "South Korea",
+          "share": 0.029,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "TUR",
+          "name": "Türkiye",
+          "share": 0.027,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "NGA",
+          "name": "Nigeria",
+          "share": 0.025,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "ARG",
+          "name": "Argentina",
+          "share": 0.019,
+          "tier": "uncharted"
+        },
+        {
+          "code": "PAK",
+          "name": "Pakistan",
+          "share": 0.016,
+          "tier": "uncharted"
+        },
+        {
+          "code": "BGD",
+          "name": "Bangladesh",
+          "share": 0.014,
+          "tier": "uncharted"
+        },
+        {
+          "code": "PHL",
+          "name": "Philippines",
+          "share": 0.013,
+          "tier": "uncharted"
+        },
+        {
+          "code": "THA",
+          "name": "Thailand",
+          "share": 0.011,
+          "tier": "uncharted"
+        },
+        {
+          "code": "VNM",
+          "name": "Vietnam",
+          "share": 0.01,
+          "tier": "uncharted"
+        },
+        {
+          "code": "IRN",
+          "name": "Iran",
+          "share": 0.009,
+          "tier": "uncharted"
+        },
+        {
+          "code": "ZAF",
+          "name": "South Africa",
+          "share": 0.008,
+          "tier": "uncharted"
+        },
+        {
+          "code": "PER",
+          "name": "Peru",
+          "share": 0.007,
+          "tier": "uncharted"
+        },
+        {
+          "code": "COL",
+          "name": "Colombia",
+          "share": 0.004,
+          "tier": "farflung"
+        },
+        {
+          "code": "COD",
+          "name": "DR Congo",
+          "share": 0.003,
+          "tier": "farflung"
+        },
+        {
+          "code": "AGO",
+          "name": "Angola",
+          "share": 0.002,
+          "tier": "farflung"
+        }
+      ],
+      "tiers": {
+        "tourist": 1,
+        "traveller": 3,
+        "wayfarer": 10,
+        "uncharted": 9,
+        "farflung": 3
+      },
+      "hints": {
+        "answerCount": 26,
+        "farflungCount": 3,
+        "initials": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "I",
+          "J",
+          "M",
+          "N",
+          "P",
+          "R",
+          "S",
+          "T",
+          "U",
+          "V"
+        ],
+        "topHint": {
+          "initials": "J",
+          "letters": 5
+        }
+      }
+    },
+    {
+      "id": "simon-bolivar",
+      "text": "Pin a country Simón Bolívar helped liberate",
+      "accepts": "country",
+      "note": "Six Bolivarian republics won independence from Spain through Bolívar's campaigns and Gran Colombia, including Panama. San Martín led Argentina and Chile.",
+      "gems": [
+        "PAN"
+      ],
+      "gemNote": null,
+      "answers": [
+        {
+          "code": "VEN",
+          "name": "Venezuela",
+          "share": 0.42,
+          "tier": "tourist"
+        },
+        {
+          "code": "BOL",
+          "name": "Bolivia",
+          "share": 0.24,
+          "tier": "traveller"
+        },
+        {
+          "code": "COL",
+          "name": "Colombia",
+          "share": 0.23,
+          "tier": "traveller"
+        },
+        {
+          "code": "PER",
+          "name": "Peru",
+          "share": 0.075,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "ECU",
+          "name": "Ecuador",
+          "share": 0.019,
+          "tier": "uncharted"
+        },
+        {
+          "code": "PAN",
+          "name": "Panama",
+          "share": 0.016,
+          "tier": "farflung"
+        }
+      ],
+      "tiers": {
+        "tourist": 1,
+        "traveller": 2,
+        "wayfarer": 1,
+        "uncharted": 1,
+        "farflung": 1
+      },
+      "hints": {
+        "answerCount": 6,
+        "farflungCount": 1,
+        "initials": [
+          "B",
+          "C",
+          "E",
+          "P",
+          "V"
+        ],
+        "topHint": {
+          "initials": "V",
+          "letters": 9
+        }
+      }
+    },
+    {
+      "id": "canyon-over-1000m",
+      "text": "Pin a country with a canyon over 1,000 metres deep (Land canyons and gorges only)",
+      "accepts": "country",
+      "note": "Land canyons and gorges with published maximum depths over 1,000 metres count. Submarine and subglacial canyons do not. Oman counts as a close call on Wadi Nakhr.",
+      "gems": [
+        "GEO",
+        "OMN",
+        "MMR"
+      ],
+      "gemNote": null,
+      "answers": [
+        {
+          "code": "USA",
+          "name": "United States",
+          "share": 0.213,
+          "tier": "tourist"
+        },
+        {
+          "code": "CHN",
+          "name": "China",
+          "share": 0.102,
+          "tier": "traveller"
+        },
+        {
+          "code": "PER",
+          "name": "Peru",
+          "share": 0.092,
+          "tier": "traveller"
+        },
+        {
+          "code": "MEX",
+          "name": "Mexico",
+          "share": 0.082,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "NPL",
+          "name": "Nepal",
+          "share": 0.053,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "CAN",
+          "name": "Canada",
+          "share": 0.047,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "IND",
+          "name": "India",
+          "share": 0.043,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "ZAF",
+          "name": "South Africa",
+          "share": 0.039,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "RUS",
+          "name": "Russia",
+          "share": 0.036,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "ESP",
+          "name": "Spain",
+          "share": 0.033,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "GRC",
+          "name": "Greece",
+          "share": 0.03,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "PAK",
+          "name": "Pakistan",
+          "share": 0.028,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "CHL",
+          "name": "Chile",
+          "share": 0.027,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "JPN",
+          "name": "Japan",
+          "share": 0.026,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "TUR",
+          "name": "Türkiye",
+          "share": 0.02,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "COL",
+          "name": "Colombia",
+          "share": 0.018,
+          "tier": "uncharted"
+        },
+        {
+          "code": "BOL",
+          "name": "Bolivia",
+          "share": 0.016,
+          "tier": "uncharted"
+        },
+        {
+          "code": "ETH",
+          "name": "Ethiopia",
+          "share": 0.015,
+          "tier": "uncharted"
+        },
+        {
+          "code": "TJK",
+          "name": "Tajikistan",
+          "share": 0.014,
+          "tier": "uncharted"
+        },
+        {
+          "code": "AFG",
+          "name": "Afghanistan",
+          "share": 0.013,
+          "tier": "uncharted"
+        },
+        {
+          "code": "MNE",
+          "name": "Montenegro",
+          "share": 0.013,
+          "tier": "uncharted"
+        },
+        {
+          "code": "TWN",
+          "name": "Taiwan",
+          "share": 0.012,
+          "tier": "uncharted"
+        },
+        {
+          "code": "BIH",
+          "name": "Bosnia and Herzegovina",
+          "share": 0.011,
+          "tier": "uncharted"
+        },
+        {
+          "code": "GEO",
+          "name": "Georgia",
+          "share": 0.007,
+          "tier": "farflung"
+        },
+        {
+          "code": "OMN",
+          "name": "Oman",
+          "share": 0.006,
+          "tier": "farflung"
+        },
+        {
+          "code": "MMR",
+          "name": "Myanmar",
+          "share": 0.005,
+          "tier": "farflung"
+        }
+      ],
+      "tiers": {
+        "tourist": 1,
+        "traveller": 2,
+        "wayfarer": 12,
+        "uncharted": 8,
+        "farflung": 3
+      },
+      "hints": {
+        "answerCount": 26,
+        "farflungCount": 3,
+        "initials": [
+          "A",
+          "B",
+          "C",
+          "E",
+          "G",
+          "I",
+          "J",
+          "M",
+          "N",
+          "O",
+          "P",
+          "R",
+          "S",
+          "T",
+          "U"
+        ],
+        "topHint": {
+          "initials": "U S",
+          "letters": 12
+        }
+      }
+    },
+    {
+      "id": "copa-america-winners",
+      "text": "Pin a country that has won the men's Copa América in football",
+      "accepts": "country",
+      "note": "Eight of CONMEBOL's ten members have won since 1916, including the earlier South American Championship. Ecuador, Venezuela and all guest nations have never won.",
+      "gems": [
+        "BOL"
+      ],
+      "gemNote": null,
+      "answers": [
+        {
+          "code": "ARG",
+          "name": "Argentina",
+          "share": 0.44,
+          "tier": "tourist"
+        },
+        {
+          "code": "BRA",
+          "name": "Brazil",
+          "share": 0.24,
+          "tier": "traveller"
+        },
+        {
+          "code": "URY",
+          "name": "Uruguay",
+          "share": 0.13,
+          "tier": "traveller"
+        },
+        {
+          "code": "CHL",
+          "name": "Chile",
+          "share": 0.065,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "COL",
+          "name": "Colombia",
+          "share": 0.055,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "PER",
+          "name": "Peru",
+          "share": 0.04,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "PRY",
+          "name": "Paraguay",
+          "share": 0.018,
+          "tier": "uncharted"
+        },
+        {
+          "code": "BOL",
+          "name": "Bolivia",
+          "share": 0.012,
+          "tier": "farflung"
+        }
+      ],
+      "tiers": {
+        "tourist": 1,
+        "traveller": 2,
+        "wayfarer": 3,
+        "uncharted": 1,
+        "farflung": 1
+      },
+      "hints": {
+        "answerCount": 8,
+        "farflungCount": 1,
+        "initials": [
+          "A",
+          "B",
+          "C",
+          "P",
+          "U"
+        ],
+        "topHint": {
+          "initials": "A",
+          "letters": 9
+        }
+      }
+    },
+    {
+      "id": "green-passport",
+      "text": "Pin a country whose regular passport cover is green (Ordinary citizen passport today)",
+      "accepts": "country",
+      "note": "Includes dark green and teal-green ordinary covers today, as in ECOWAS, CEMAC and Indonesia. South Korea, Vietnam and Uzbekistan switched away from green.",
+      "gems": [
+        "VAT",
+        "VUT",
+        "TON"
+      ],
+      "gemNote": null,
+      "answers": [
+        {
+          "code": "MEX",
+          "name": "Mexico",
+          "share": 0.173,
+          "tier": "tourist"
+        },
+        {
+          "code": "PAK",
+          "name": "Pakistan",
+          "share": 0.101,
+          "tier": "traveller"
+        },
+        {
+          "code": "SAU",
+          "name": "Saudi Arabia",
+          "share": 0.096,
+          "tier": "traveller"
+        },
+        {
+          "code": "NGA",
+          "name": "Nigeria",
+          "share": 0.087,
+          "tier": "traveller"
+        },
+        {
+          "code": "ZAF",
+          "name": "South Africa",
+          "share": 0.077,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "TWN",
+          "name": "Taiwan",
+          "share": 0.033,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "EGY",
+          "name": "Egypt",
+          "share": 0.031,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "MAR",
+          "name": "Morocco",
+          "share": 0.029,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "IDN",
+          "name": "Indonesia",
+          "share": 0.028,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "BGD",
+          "name": "Bangladesh",
+          "share": 0.027,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "DZA",
+          "name": "Algeria",
+          "share": 0.026,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "GHA",
+          "name": "Ghana",
+          "share": 0.025,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "TUN",
+          "name": "Tunisia",
+          "share": 0.024,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "CIV",
+          "name": "Ivory Coast",
+          "share": 0.023,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "CMR",
+          "name": "Cameroon",
+          "share": 0.023,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "ZWE",
+          "name": "Zimbabwe",
+          "share": 0.022,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "ZMB",
+          "name": "Zambia",
+          "share": 0.022,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "NAM",
+          "name": "Namibia",
+          "share": 0.021,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "AZE",
+          "name": "Azerbaijan",
+          "share": 0.021,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "TKM",
+          "name": "Turkmenistan",
+          "share": 0.02,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "MLI",
+          "name": "Mali",
+          "share": 0.009,
+          "tier": "uncharted"
+        },
+        {
+          "code": "BFA",
+          "name": "Burkina Faso",
+          "share": 0.008,
+          "tier": "uncharted"
+        },
+        {
+          "code": "NER",
+          "name": "Niger",
+          "share": 0.008,
+          "tier": "uncharted"
+        },
+        {
+          "code": "MRT",
+          "name": "Mauritania",
+          "share": 0.007,
+          "tier": "uncharted"
+        },
+        {
+          "code": "GIN",
+          "name": "Guinea",
+          "share": 0.007,
+          "tier": "uncharted"
+        },
+        {
+          "code": "BEN",
+          "name": "Benin",
+          "share": 0.006,
+          "tier": "uncharted"
+        },
+        {
+          "code": "TGO",
+          "name": "Togo",
+          "share": 0.006,
+          "tier": "uncharted"
+        },
+        {
+          "code": "SLE",
+          "name": "Sierra Leone",
+          "share": 0.005,
+          "tier": "uncharted"
+        },
+        {
+          "code": "LBR",
+          "name": "Liberia",
+          "share": 0.005,
+          "tier": "uncharted"
+        },
+        {
+          "code": "GMB",
+          "name": "Gambia",
+          "share": 0.005,
+          "tier": "uncharted"
+        },
+        {
+          "code": "GNB",
+          "name": "Guinea-Bissau",
+          "share": 0.004,
+          "tier": "uncharted"
+        },
+        {
+          "code": "TCD",
+          "name": "Chad",
+          "share": 0.004,
+          "tier": "uncharted"
+        },
+        {
+          "code": "GAB",
+          "name": "Gabon",
+          "share": 0.004,
+          "tier": "uncharted"
+        },
+        {
+          "code": "COG",
+          "name": "Republic of the Congo",
+          "share": 0.003,
+          "tier": "uncharted"
+        },
+        {
+          "code": "CAF",
+          "name": "Central African Republic",
+          "share": 0.003,
+          "tier": "uncharted"
+        },
+        {
+          "code": "COM",
+          "name": "Comoros",
+          "share": 0.003,
+          "tier": "uncharted"
+        },
+        {
+          "code": "SLB",
+          "name": "Solomon Islands",
+          "share": 0.002,
+          "tier": "uncharted"
+        },
+        {
+          "code": "VAT",
+          "name": "Vatican City",
+          "share": 0.002,
+          "tier": "farflung"
+        },
+        {
+          "code": "VUT",
+          "name": "Vanuatu",
+          "share": 0.001,
+          "tier": "farflung"
+        },
+        {
+          "code": "TON",
+          "name": "Tonga",
+          "share": 0.001,
+          "tier": "farflung"
+        }
+      ],
+      "tiers": {
+        "tourist": 1,
+        "traveller": 3,
+        "wayfarer": 16,
+        "uncharted": 17,
+        "farflung": 3
+      },
+      "hints": {
+        "answerCount": 40,
+        "farflungCount": 3,
+        "initials": [
+          "A",
+          "B",
+          "C",
+          "E",
+          "G",
+          "I",
+          "L",
+          "M",
+          "N",
+          "P",
+          "R",
+          "S",
+          "T",
+          "V",
+          "Z"
+        ],
+        "topHint": {
+          "initials": "M",
+          "letters": 6
+        }
+      }
+    }
+  ]
+}
