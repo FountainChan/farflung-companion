@@ -1,0 +1,1401 @@
+{
+  "day": "2026-12-30",
+  "expedition": 87,
+  "prompts": [
+    {
+      "id": "flags-three-horizontal-stripes",
+      "text": "Pin a country whose main national flag has exactly three horizontal stripes (Not government, military or ship flags)",
+      "accepts": "country",
+      "note": "Counts unequal bands, emblems, hoist bars and triangles, and edged fields like Belize's. Vertical tricolours and five-band flags such as Kenya's do not count.",
+      "gems": [
+        "NRU",
+        "STP",
+        "MRT"
+      ],
+      "gemNote": null,
+      "answers": [
+        {
+          "code": "DEU",
+          "name": "Germany",
+          "share": null,
+          "tier": "tourist"
+        },
+        {
+          "code": "RUS",
+          "name": "Russia",
+          "share": null,
+          "tier": "traveller"
+        },
+        {
+          "code": "NLD",
+          "name": "Netherlands",
+          "share": null,
+          "tier": "traveller"
+        },
+        {
+          "code": "IND",
+          "name": "India",
+          "share": null,
+          "tier": "traveller"
+        },
+        {
+          "code": "ARE",
+          "name": "United Arab Emirates",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "ARG",
+          "name": "Argentina",
+          "share": null,
+          "tier": "traveller"
+        },
+        {
+          "code": "ARM",
+          "name": "Armenia",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "AUT",
+          "name": "Austria",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "AZE",
+          "name": "Azerbaijan",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "BGR",
+          "name": "Bulgaria",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "BHS",
+          "name": "Bahamas",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "BLZ",
+          "name": "Belize",
+          "share": null,
+          "tier": "farflung"
+        },
+        {
+          "code": "BOL",
+          "name": "Bolivia",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "COL",
+          "name": "Colombia",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "ECU",
+          "name": "Ecuador",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "EGY",
+          "name": "Egypt",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "ESP",
+          "name": "Spain",
+          "share": null,
+          "tier": "traveller"
+        },
+        {
+          "code": "EST",
+          "name": "Estonia",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "ETH",
+          "name": "Ethiopia",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "GAB",
+          "name": "Gabon",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "GHA",
+          "name": "Ghana",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "GNQ",
+          "name": "Equatorial Guinea",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "HND",
+          "name": "Honduras",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "HRV",
+          "name": "Croatia",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "HUN",
+          "name": "Hungary",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "IRN",
+          "name": "Iran",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "IRQ",
+          "name": "Iraq",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "JOR",
+          "name": "Jordan",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "KHM",
+          "name": "Cambodia",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "KWT",
+          "name": "Kuwait",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "LAO",
+          "name": "Laos",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "LBN",
+          "name": "Lebanon",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "LBY",
+          "name": "Libya",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "LSO",
+          "name": "Lesotho",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "LTU",
+          "name": "Lithuania",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "LUX",
+          "name": "Luxembourg",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "LVA",
+          "name": "Latvia",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "MMR",
+          "name": "Myanmar",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "MRT",
+          "name": "Mauritania",
+          "share": null,
+          "tier": "farflung"
+        },
+        {
+          "code": "MWI",
+          "name": "Malawi",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "NER",
+          "name": "Niger",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "NIC",
+          "name": "Nicaragua",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "NRU",
+          "name": "Nauru",
+          "share": null,
+          "tier": "farflung"
+        },
+        {
+          "code": "OMN",
+          "name": "Oman",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "PRY",
+          "name": "Paraguay",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "PSE",
+          "name": "Palestine",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "RWA",
+          "name": "Rwanda",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "SDN",
+          "name": "Sudan",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "SLE",
+          "name": "Sierra Leone",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "SLV",
+          "name": "El Salvador",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "SRB",
+          "name": "Serbia",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "STP",
+          "name": "São Tomé and Príncipe",
+          "share": null,
+          "tier": "farflung"
+        },
+        {
+          "code": "SVK",
+          "name": "Slovakia",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "SVN",
+          "name": "Slovenia",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "SYR",
+          "name": "Syria",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "TJK",
+          "name": "Tajikistan",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "VEN",
+          "name": "Venezuela",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "YEM",
+          "name": "Yemen",
+          "share": null,
+          "tier": "wayfarer"
+        }
+      ],
+      "tiers": {
+        "tourist": 1,
+        "traveller": 5,
+        "wayfarer": 28,
+        "uncharted": 20,
+        "farflung": 4
+      },
+      "hints": {
+        "answerCount": 58,
+        "farflungCount": 4,
+        "initials": [
+          "A",
+          "B",
+          "C",
+          "E",
+          "G",
+          "H",
+          "I",
+          "J",
+          "K",
+          "L",
+          "M",
+          "N",
+          "O",
+          "P",
+          "R",
+          "S",
+          "T",
+          "U",
+          "V",
+          "Y"
+        ],
+        "topHint": {
+          "initials": "G",
+          "letters": 7
+        }
+      }
+    },
+    {
+      "id": "other-new-year-holiday",
+      "text": "Pin a country that observes a New Year other than 1 January as a public holiday (National or regional statutory holiday, under any name)",
+      "accepts": "country",
+      "note": "Lunar, Islamic, Nowruz, South Asian, Hebrew, Ge'ez, Amazigh, Matariki, Julian and Andean New Years count. Regional holidays count too.",
+      "gems": [
+        "SUR",
+        "MUS",
+        "CHL"
+      ],
+      "gemNote": null,
+      "answers": [
+        {
+          "code": "CHN",
+          "name": "China",
+          "share": null,
+          "tier": "tourist"
+        },
+        {
+          "code": "IND",
+          "name": "India",
+          "share": null,
+          "tier": "traveller"
+        },
+        {
+          "code": "KOR",
+          "name": "South Korea",
+          "share": null,
+          "tier": "traveller"
+        },
+        {
+          "code": "VNM",
+          "name": "Vietnam",
+          "share": null,
+          "tier": "traveller"
+        },
+        {
+          "code": "ALB",
+          "name": "Albania",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "ARE",
+          "name": "United Arab Emirates",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "AZE",
+          "name": "Azerbaijan",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "BGD",
+          "name": "Bangladesh",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "BHR",
+          "name": "Bahrain",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "BIH",
+          "name": "Bosnia and Herzegovina",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "BOL",
+          "name": "Bolivia",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "BRN",
+          "name": "Brunei",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "BTN",
+          "name": "Bhutan",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "CHL",
+          "name": "Chile",
+          "share": null,
+          "tier": "farflung"
+        },
+        {
+          "code": "COM",
+          "name": "Comoros",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "DJI",
+          "name": "Djibouti",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "DZA",
+          "name": "Algeria",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "EGY",
+          "name": "Egypt",
+          "share": null,
+          "tier": "traveller"
+        },
+        {
+          "code": "ERI",
+          "name": "Eritrea",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "ETH",
+          "name": "Ethiopia",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "IDN",
+          "name": "Indonesia",
+          "share": null,
+          "tier": "traveller"
+        },
+        {
+          "code": "IRN",
+          "name": "Iran",
+          "share": null,
+          "tier": "traveller"
+        },
+        {
+          "code": "IRQ",
+          "name": "Iraq",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "ISR",
+          "name": "Israel",
+          "share": null,
+          "tier": "traveller"
+        },
+        {
+          "code": "JOR",
+          "name": "Jordan",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "KAZ",
+          "name": "Kazakhstan",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "KGZ",
+          "name": "Kyrgyzstan",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "KHM",
+          "name": "Cambodia",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "KWT",
+          "name": "Kuwait",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "LAO",
+          "name": "Laos",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "LBN",
+          "name": "Lebanon",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "LBY",
+          "name": "Libya",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "LKA",
+          "name": "Sri Lanka",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "MAR",
+          "name": "Morocco",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "MDV",
+          "name": "Maldives",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "MMR",
+          "name": "Myanmar",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "MNG",
+          "name": "Mongolia",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "MRT",
+          "name": "Mauritania",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "MUS",
+          "name": "Mauritius",
+          "share": null,
+          "tier": "farflung"
+        },
+        {
+          "code": "MYS",
+          "name": "Malaysia",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "NER",
+          "name": "Niger",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "NGA",
+          "name": "Nigeria",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "NPL",
+          "name": "Nepal",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "NZL",
+          "name": "New Zealand",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "OMN",
+          "name": "Oman",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "PER",
+          "name": "Peru",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "PHL",
+          "name": "Philippines",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "PRK",
+          "name": "North Korea",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "PSE",
+          "name": "Palestine",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "RUS",
+          "name": "Russia",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "SDN",
+          "name": "Sudan",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "SEN",
+          "name": "Senegal",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "SGP",
+          "name": "Singapore",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "SOM",
+          "name": "Somalia",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "SUR",
+          "name": "Suriname",
+          "share": null,
+          "tier": "farflung"
+        },
+        {
+          "code": "SYR",
+          "name": "Syria",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "THA",
+          "name": "Thailand",
+          "share": null,
+          "tier": "traveller"
+        },
+        {
+          "code": "TJK",
+          "name": "Tajikistan",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "TKM",
+          "name": "Turkmenistan",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "TUN",
+          "name": "Tunisia",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "TWN",
+          "name": "Taiwan",
+          "share": null,
+          "tier": "traveller"
+        },
+        {
+          "code": "TZA",
+          "name": "Tanzania",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "USA",
+          "name": "United States",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "UZB",
+          "name": "Uzbekistan",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "YEM",
+          "name": "Yemen",
+          "share": null,
+          "tier": "uncharted"
+        }
+      ],
+      "tiers": {
+        "tourist": 1,
+        "traveller": 9,
+        "wayfarer": 23,
+        "uncharted": 29,
+        "farflung": 3
+      },
+      "hints": {
+        "answerCount": 65,
+        "farflungCount": 3,
+        "initials": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "I",
+          "J",
+          "K",
+          "L",
+          "M",
+          "N",
+          "O",
+          "P",
+          "R",
+          "S",
+          "T",
+          "U",
+          "V",
+          "Y"
+        ],
+        "topHint": {
+          "initials": "C",
+          "letters": 5
+        }
+      }
+    },
+    {
+      "id": "olympic-1896-athletes",
+      "text": "Pin a country whose athletes competed at the first modern Olympics in 1896 (By 1896 national delegations)",
+      "accepts": "country",
+      "note": "Fourteen national delegations took part in Athens, Austria and Hungary apart (Chile's start is debated). Athletes from Ireland, Serbia, Slovakia and Egypt raced for other teams.",
+      "gems": [
+        "CHL",
+        "BGR"
+      ],
+      "gemNote": null,
+      "answers": [
+        {
+          "code": "GRC",
+          "name": "Greece",
+          "share": null,
+          "tier": "tourist"
+        },
+        {
+          "code": "USA",
+          "name": "United States",
+          "share": null,
+          "tier": "traveller"
+        },
+        {
+          "code": "GBR",
+          "name": "United Kingdom",
+          "share": null,
+          "tier": "traveller"
+        },
+        {
+          "code": "FRA",
+          "name": "France",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "AUS",
+          "name": "Australia",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "AUT",
+          "name": "Austria",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "BGR",
+          "name": "Bulgaria",
+          "share": null,
+          "tier": "farflung"
+        },
+        {
+          "code": "CHE",
+          "name": "Switzerland",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "CHL",
+          "name": "Chile",
+          "share": null,
+          "tier": "farflung"
+        },
+        {
+          "code": "DEU",
+          "name": "Germany",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "DNK",
+          "name": "Denmark",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "HUN",
+          "name": "Hungary",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "ITA",
+          "name": "Italy",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "SWE",
+          "name": "Sweden",
+          "share": null,
+          "tier": "uncharted"
+        }
+      ],
+      "tiers": {
+        "tourist": 1,
+        "traveller": 2,
+        "wayfarer": 4,
+        "uncharted": 5,
+        "farflung": 2
+      },
+      "hints": {
+        "answerCount": 14,
+        "farflungCount": 2,
+        "initials": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "F",
+          "G",
+          "H",
+          "I",
+          "S",
+          "U"
+        ],
+        "topHint": {
+          "initials": "G",
+          "letters": 6
+        }
+      }
+    },
+    {
+      "id": "caucasus-mountains",
+      "text": "Pin a country the Caucasus Mountains run through",
+      "accepts": "country",
+      "note": "Six countries across both the Greater and Lesser Caucasus, from Mount Elbrus in Russia south to northeastern Turkey and northwestern Iran.",
+      "gems": [
+        "IRN"
+      ],
+      "gemNote": null,
+      "answers": [
+        {
+          "code": "GEO",
+          "name": "Georgia",
+          "share": null,
+          "tier": "tourist"
+        },
+        {
+          "code": "RUS",
+          "name": "Russia",
+          "share": null,
+          "tier": "traveller"
+        },
+        {
+          "code": "ARM",
+          "name": "Armenia",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "AZE",
+          "name": "Azerbaijan",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "IRN",
+          "name": "Iran",
+          "share": null,
+          "tier": "farflung"
+        },
+        {
+          "code": "TUR",
+          "name": "Türkiye",
+          "share": null,
+          "tier": "uncharted"
+        }
+      ],
+      "tiers": {
+        "tourist": 1,
+        "traveller": 1,
+        "wayfarer": 2,
+        "uncharted": 1,
+        "farflung": 1
+      },
+      "hints": {
+        "answerCount": 6,
+        "farflungCount": 1,
+        "initials": [
+          "A",
+          "G",
+          "I",
+          "R",
+          "T"
+        ],
+        "topHint": {
+          "initials": "G",
+          "letters": 7
+        }
+      }
+    },
+    {
+      "id": "krispy-kreme",
+      "text": "Pin a country that has had a Krispy Kreme doughnut shop (Official chain locations only, no independent shops)",
+      "accepts": "country",
+      "note": "Past and present official shops and pop-ups count, including former markets such as Russia, Iceland, China, Colombia, Peru, Lebanon and Bangladesh. Announced-only deals do not.",
+      "gems": [
+        "MUS",
+        "UZB",
+        "MMR"
+      ],
+      "gemNote": null,
+      "answers": [
+        {
+          "code": "USA",
+          "name": "United States",
+          "share": null,
+          "tier": "tourist"
+        },
+        {
+          "code": "CAN",
+          "name": "Canada",
+          "share": null,
+          "tier": "traveller"
+        },
+        {
+          "code": "GBR",
+          "name": "United Kingdom",
+          "share": null,
+          "tier": "traveller"
+        },
+        {
+          "code": "AUS",
+          "name": "Australia",
+          "share": null,
+          "tier": "traveller"
+        },
+        {
+          "code": "ARE",
+          "name": "United Arab Emirates",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "BGD",
+          "name": "Bangladesh",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "BHR",
+          "name": "Bahrain",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "BRA",
+          "name": "Brazil",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "CHE",
+          "name": "Switzerland",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "CHL",
+          "name": "Chile",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "CHN",
+          "name": "China",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "COL",
+          "name": "Colombia",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "CRI",
+          "name": "Costa Rica",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "DEU",
+          "name": "Germany",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "DOM",
+          "name": "Dominican Republic",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "ECU",
+          "name": "Ecuador",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "EGY",
+          "name": "Egypt",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "ESP",
+          "name": "Spain",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "EST",
+          "name": "Estonia",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "FRA",
+          "name": "France",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "GTM",
+          "name": "Guatemala",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "IDN",
+          "name": "Indonesia",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "IND",
+          "name": "India",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "IRL",
+          "name": "Ireland",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "ISL",
+          "name": "Iceland",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "JAM",
+          "name": "Jamaica",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "JOR",
+          "name": "Jordan",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "JPN",
+          "name": "Japan",
+          "share": null,
+          "tier": "traveller"
+        },
+        {
+          "code": "KAZ",
+          "name": "Kazakhstan",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "KHM",
+          "name": "Cambodia",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "KOR",
+          "name": "South Korea",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "KWT",
+          "name": "Kuwait",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "LBN",
+          "name": "Lebanon",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "MAR",
+          "name": "Morocco",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "MEX",
+          "name": "Mexico",
+          "share": null,
+          "tier": "traveller"
+        },
+        {
+          "code": "MMR",
+          "name": "Myanmar",
+          "share": null,
+          "tier": "farflung"
+        },
+        {
+          "code": "MUS",
+          "name": "Mauritius",
+          "share": null,
+          "tier": "farflung"
+        },
+        {
+          "code": "MYS",
+          "name": "Malaysia",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "NGA",
+          "name": "Nigeria",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "NZL",
+          "name": "New Zealand",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "PAN",
+          "name": "Panama",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "PER",
+          "name": "Peru",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "PHL",
+          "name": "Philippines",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "QAT",
+          "name": "Qatar",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "RUS",
+          "name": "Russia",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "SAU",
+          "name": "Saudi Arabia",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "SGP",
+          "name": "Singapore",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "THA",
+          "name": "Thailand",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "TUR",
+          "name": "Türkiye",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "TWN",
+          "name": "Taiwan",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "UZB",
+          "name": "Uzbekistan",
+          "share": null,
+          "tier": "farflung"
+        },
+        {
+          "code": "ZAF",
+          "name": "South Africa",
+          "share": null,
+          "tier": "wayfarer"
+        }
+      ],
+      "tiers": {
+        "tourist": 1,
+        "traveller": 5,
+        "wayfarer": 22,
+        "uncharted": 21,
+        "farflung": 3
+      },
+      "hints": {
+        "answerCount": 52,
+        "farflungCount": 3,
+        "initials": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "I",
+          "J",
+          "K",
+          "L",
+          "M",
+          "N",
+          "P",
+          "Q",
+          "R",
+          "S",
+          "T",
+          "U"
+        ],
+        "topHint": {
+          "initials": "U S",
+          "letters": 12
+        }
+      }
+    }
+  ]
+}

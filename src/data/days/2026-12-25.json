@@ -1,0 +1,1010 @@
+{
+  "day": "2026-12-25",
+  "expedition": 82,
+  "prompts": [
+    {
+      "id": "wild-lions",
+      "text": "Pin a country where lions live in the wild",
+      "accepts": "country",
+      "note": "Lions brought back to a park count, as in Rwanda. Wild lions are now thought locally extinct in Ghana, Côte d'Ivoire, Mali and Guinea.",
+      "gems": [
+        "BEN"
+      ],
+      "gemNote": "Northern Benin's Pendjari National Park anchors the W-Arly-Pendjari complex, home to the largest surviving population of West African lions.",
+      "answers": [
+        {
+          "code": "ZAF",
+          "name": "South Africa",
+          "share": null,
+          "tier": "tourist"
+        },
+        {
+          "code": "KEN",
+          "name": "Kenya",
+          "share": null,
+          "tier": "traveller"
+        },
+        {
+          "code": "TZA",
+          "name": "Tanzania",
+          "share": null,
+          "tier": "traveller"
+        },
+        {
+          "code": "NAM",
+          "name": "Namibia",
+          "share": null,
+          "tier": "traveller"
+        },
+        {
+          "code": "AGO",
+          "name": "Angola",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "BEN",
+          "name": "Benin",
+          "share": null,
+          "tier": "farflung"
+        },
+        {
+          "code": "BFA",
+          "name": "Burkina Faso",
+          "share": null,
+          "tier": "farflung"
+        },
+        {
+          "code": "BWA",
+          "name": "Botswana",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "CAF",
+          "name": "Central African Republic",
+          "share": null,
+          "tier": "farflung"
+        },
+        {
+          "code": "CMR",
+          "name": "Cameroon",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "COD",
+          "name": "DR Congo",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "ETH",
+          "name": "Ethiopia",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "GNB",
+          "name": "Guinea-Bissau",
+          "share": null,
+          "tier": "farflung"
+        },
+        {
+          "code": "IND",
+          "name": "India",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "MOZ",
+          "name": "Mozambique",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "MWI",
+          "name": "Malawi",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "NER",
+          "name": "Niger",
+          "share": null,
+          "tier": "farflung"
+        },
+        {
+          "code": "NGA",
+          "name": "Nigeria",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "RWA",
+          "name": "Rwanda",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "SDN",
+          "name": "Sudan",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "SEN",
+          "name": "Senegal",
+          "share": null,
+          "tier": "farflung"
+        },
+        {
+          "code": "SOM",
+          "name": "Somalia",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "SSD",
+          "name": "South Sudan",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "SWZ",
+          "name": "Eswatini",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "TCD",
+          "name": "Chad",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "UGA",
+          "name": "Uganda",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "ZMB",
+          "name": "Zambia",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "ZWE",
+          "name": "Zimbabwe",
+          "share": null,
+          "tier": "traveller"
+        }
+      ],
+      "tiers": {
+        "tourist": 1,
+        "traveller": 4,
+        "wayfarer": 9,
+        "uncharted": 8,
+        "farflung": 6
+      },
+      "hints": {
+        "answerCount": 28,
+        "farflungCount": 6,
+        "initials": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "G",
+          "I",
+          "K",
+          "M",
+          "N",
+          "R",
+          "S",
+          "T",
+          "U",
+          "Z"
+        ],
+        "topHint": {
+          "initials": "S A",
+          "letters": 11
+        }
+      }
+    },
+    {
+      "id": "fifa-womens-world-cup-teams",
+      "text": "Pin a country that has played in the FIFA Women's World Cup (Finals tournaments through 2023)",
+      "accepts": "country",
+      "note": "Senior FIFA Women's World Cup finals from 1991 to 2023 count (43 countries). England and Scotland both count for the UK; Chinese Taipei counts for Taiwan.",
+      "gems": [
+        "GNQ"
+      ],
+      "gemNote": null,
+      "answers": [
+        {
+          "code": "USA",
+          "name": "United States",
+          "share": null,
+          "tier": "tourist"
+        },
+        {
+          "code": "ESP",
+          "name": "Spain",
+          "share": null,
+          "tier": "traveller"
+        },
+        {
+          "code": "BRA",
+          "name": "Brazil",
+          "share": null,
+          "tier": "traveller"
+        },
+        {
+          "code": "DEU",
+          "name": "Germany",
+          "share": null,
+          "tier": "traveller"
+        },
+        {
+          "code": "ARG",
+          "name": "Argentina",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "AUS",
+          "name": "Australia",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "CAN",
+          "name": "Canada",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "CHE",
+          "name": "Switzerland",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "CHL",
+          "name": "Chile",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "CHN",
+          "name": "China",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "CIV",
+          "name": "Ivory Coast",
+          "share": null,
+          "tier": "farflung"
+        },
+        {
+          "code": "CMR",
+          "name": "Cameroon",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "COL",
+          "name": "Colombia",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "CRI",
+          "name": "Costa Rica",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "DNK",
+          "name": "Denmark",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "ECU",
+          "name": "Ecuador",
+          "share": null,
+          "tier": "farflung"
+        },
+        {
+          "code": "FRA",
+          "name": "France",
+          "share": null,
+          "tier": "traveller"
+        },
+        {
+          "code": "GBR",
+          "name": "United Kingdom",
+          "share": null,
+          "tier": "traveller"
+        },
+        {
+          "code": "GHA",
+          "name": "Ghana",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "GNQ",
+          "name": "Equatorial Guinea",
+          "share": null,
+          "tier": "farflung"
+        },
+        {
+          "code": "HTI",
+          "name": "Haiti",
+          "share": null,
+          "tier": "farflung"
+        },
+        {
+          "code": "IRL",
+          "name": "Ireland",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "ITA",
+          "name": "Italy",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "JAM",
+          "name": "Jamaica",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "JPN",
+          "name": "Japan",
+          "share": null,
+          "tier": "traveller"
+        },
+        {
+          "code": "KOR",
+          "name": "South Korea",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "MAR",
+          "name": "Morocco",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "MEX",
+          "name": "Mexico",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "NGA",
+          "name": "Nigeria",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "NLD",
+          "name": "Netherlands",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "NOR",
+          "name": "Norway",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "NZL",
+          "name": "New Zealand",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "PAN",
+          "name": "Panama",
+          "share": null,
+          "tier": "farflung"
+        },
+        {
+          "code": "PHL",
+          "name": "Philippines",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "PRK",
+          "name": "North Korea",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "PRT",
+          "name": "Portugal",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "RUS",
+          "name": "Russia",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "SWE",
+          "name": "Sweden",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "THA",
+          "name": "Thailand",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "TWN",
+          "name": "Taiwan",
+          "share": null,
+          "tier": "farflung"
+        },
+        {
+          "code": "VNM",
+          "name": "Vietnam",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "ZAF",
+          "name": "South Africa",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "ZMB",
+          "name": "Zambia",
+          "share": null,
+          "tier": "farflung"
+        }
+      ],
+      "tiers": {
+        "tourist": 1,
+        "traveller": 6,
+        "wayfarer": 15,
+        "uncharted": 14,
+        "farflung": 7
+      },
+      "hints": {
+        "answerCount": 43,
+        "farflungCount": 7,
+        "initials": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H",
+          "I",
+          "J",
+          "M",
+          "N",
+          "P",
+          "R",
+          "S",
+          "T",
+          "U",
+          "V",
+          "Z"
+        ],
+        "topHint": {
+          "initials": "U S",
+          "letters": 12
+        }
+      }
+    },
+    {
+      "id": "capital-starts-san-saint",
+      "text": "Pin a country whose capital starts with San, Saint, Santo or São (Includes St. and names where the prefix is joined)",
+      "accepts": "country",
+      "note": "Official national capitals starting with San, Saint (or St.), Santo or São count, including single-word names like Santiago and Sana'a.",
+      "gems": [
+        "ATG"
+      ],
+      "gemNote": null,
+      "answers": [
+        {
+          "code": "CRI",
+          "name": "Costa Rica",
+          "share": null,
+          "tier": "tourist"
+        },
+        {
+          "code": "DOM",
+          "name": "Dominican Republic",
+          "share": null,
+          "tier": "traveller"
+        },
+        {
+          "code": "CHL",
+          "name": "Chile",
+          "share": null,
+          "tier": "traveller"
+        },
+        {
+          "code": "SLV",
+          "name": "El Salvador",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "ATG",
+          "name": "Antigua and Barbuda",
+          "share": null,
+          "tier": "farflung"
+        },
+        {
+          "code": "GRD",
+          "name": "Grenada",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "SMR",
+          "name": "San Marino",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "STP",
+          "name": "São Tomé and Príncipe",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "YEM",
+          "name": "Yemen",
+          "share": null,
+          "tier": "farflung"
+        }
+      ],
+      "tiers": {
+        "tourist": 1,
+        "traveller": 2,
+        "wayfarer": 2,
+        "uncharted": 2,
+        "farflung": 2
+      },
+      "hints": {
+        "answerCount": 9,
+        "farflungCount": 2,
+        "initials": [
+          "A",
+          "C",
+          "D",
+          "E",
+          "G",
+          "S",
+          "Y"
+        ],
+        "topHint": {
+          "initials": "C R",
+          "letters": 9
+        }
+      }
+    },
+    {
+      "id": "first-flight-around-earth",
+      "text": "Pin a country where the first round-the-world flight touched down in 1924",
+      "accepts": "country",
+      "note": "Every documented landing or refuelling stop by the four 1924 Douglas World Cruisers counts under modern borders, including Greenland (Denmark) and the Kuril Islands (Russia).",
+      "gems": [
+        "KHM"
+      ],
+      "gemNote": null,
+      "answers": [
+        {
+          "code": "USA",
+          "name": "United States",
+          "share": null,
+          "tier": "tourist"
+        },
+        {
+          "code": "GBR",
+          "name": "United Kingdom",
+          "share": null,
+          "tier": "traveller"
+        },
+        {
+          "code": "FRA",
+          "name": "France",
+          "share": null,
+          "tier": "traveller"
+        },
+        {
+          "code": "JPN",
+          "name": "Japan",
+          "share": null,
+          "tier": "traveller"
+        },
+        {
+          "code": "AUT",
+          "name": "Austria",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "BGD",
+          "name": "Bangladesh",
+          "share": null,
+          "tier": "farflung"
+        },
+        {
+          "code": "CAN",
+          "name": "Canada",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "CHN",
+          "name": "China",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "DNK",
+          "name": "Denmark",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "HUN",
+          "name": "Hungary",
+          "share": null,
+          "tier": "farflung"
+        },
+        {
+          "code": "IND",
+          "name": "India",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "IRN",
+          "name": "Iran",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "IRQ",
+          "name": "Iraq",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "ISL",
+          "name": "Iceland",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "KHM",
+          "name": "Cambodia",
+          "share": null,
+          "tier": "farflung"
+        },
+        {
+          "code": "MMR",
+          "name": "Myanmar",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "PAK",
+          "name": "Pakistan",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "ROU",
+          "name": "Romania",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "RUS",
+          "name": "Russia",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "SYR",
+          "name": "Syria",
+          "share": null,
+          "tier": "farflung"
+        },
+        {
+          "code": "THA",
+          "name": "Thailand",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "TUR",
+          "name": "Türkiye",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "VNM",
+          "name": "Vietnam",
+          "share": null,
+          "tier": "uncharted"
+        }
+      ],
+      "tiers": {
+        "tourist": 1,
+        "traveller": 3,
+        "wayfarer": 8,
+        "uncharted": 7,
+        "farflung": 4
+      },
+      "hints": {
+        "answerCount": 23,
+        "farflungCount": 4,
+        "initials": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "F",
+          "H",
+          "I",
+          "J",
+          "M",
+          "P",
+          "R",
+          "S",
+          "T",
+          "U",
+          "V"
+        ],
+        "topHint": {
+          "initials": "U S",
+          "letters": 12
+        }
+      }
+    },
+    {
+      "id": "land-border-shorter-than-marathon",
+      "text": "Pin a country whose land border with one neighbour is shorter than a marathon (Under 42.195 km in total with that neighbour)",
+      "accepts": "country",
+      "note": "Total land borders under 42.195 km count, including territories, Bahrain's causeway island, and Armenia-Iran (35-44 km across sources). Guantanamo Bay does not.",
+      "gems": [
+        "BHR"
+      ],
+      "gemNote": null,
+      "answers": [
+        {
+          "code": "ITA",
+          "name": "Italy",
+          "share": null,
+          "tier": "tourist"
+        },
+        {
+          "code": "VAT",
+          "name": "Vatican City",
+          "share": null,
+          "tier": "traveller"
+        },
+        {
+          "code": "FRA",
+          "name": "France",
+          "share": null,
+          "tier": "traveller"
+        },
+        {
+          "code": "ESP",
+          "name": "Spain",
+          "share": null,
+          "tier": "traveller"
+        },
+        {
+          "code": "ARM",
+          "name": "Armenia",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "AUT",
+          "name": "Austria",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "AZE",
+          "name": "Azerbaijan",
+          "share": null,
+          "tier": "farflung"
+        },
+        {
+          "code": "BHR",
+          "name": "Bahrain",
+          "share": null,
+          "tier": "farflung"
+        },
+        {
+          "code": "BWA",
+          "name": "Botswana",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "CAN",
+          "name": "Canada",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "CHE",
+          "name": "Switzerland",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "DNK",
+          "name": "Denmark",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "EGY",
+          "name": "Egypt",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "GBR",
+          "name": "United Kingdom",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "HRV",
+          "name": "Croatia",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "IRN",
+          "name": "Iran",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "LIE",
+          "name": "Liechtenstein",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "MAR",
+          "name": "Morocco",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "MCO",
+          "name": "Monaco",
+          "share": null,
+          "tier": "traveller"
+        },
+        {
+          "code": "MNE",
+          "name": "Montenegro",
+          "share": null,
+          "tier": "farflung"
+        },
+        {
+          "code": "NLD",
+          "name": "Netherlands",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "PRK",
+          "name": "North Korea",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "PSE",
+          "name": "Palestine",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "RUS",
+          "name": "Russia",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "SAU",
+          "name": "Saudi Arabia",
+          "share": null,
+          "tier": "farflung"
+        },
+        {
+          "code": "SMR",
+          "name": "San Marino",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "TUR",
+          "name": "Türkiye",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "ZMB",
+          "name": "Zambia",
+          "share": null,
+          "tier": "uncharted"
+        }
+      ],
+      "tiers": {
+        "tourist": 1,
+        "traveller": 4,
+        "wayfarer": 8,
+        "uncharted": 11,
+        "farflung": 4
+      },
+      "hints": {
+        "answerCount": 28,
+        "farflungCount": 4,
+        "initials": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "I",
+          "L",
+          "M",
+          "N",
+          "P",
+          "R",
+          "S",
+          "T",
+          "U",
+          "V",
+          "Z"
+        ],
+        "topHint": {
+          "initials": "I",
+          "letters": 5
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,913 @@
+{
+  "day": "2026-12-31",
+  "expedition": 88,
+  "prompts": [
+    {
+      "id": "transcontinental-countries",
+      "text": "Pin a country whose land lies in more than one continent (Islands and territories count, Antarctic claims don't)",
+      "accepts": "country",
+      "note": "Antarctic claims are excluded. Australia, Colombia, Japan, Norway and Venezuela count as close calls for their outlying islands. The UN groups Bouvet with South America.",
+      "gems": [
+        "VEN",
+        "JPN"
+      ],
+      "gemNote": null,
+      "answers": [
+        {
+          "code": "RUS",
+          "name": "Russia",
+          "share": null,
+          "tier": "tourist"
+        },
+        {
+          "code": "TUR",
+          "name": "Türkiye",
+          "share": null,
+          "tier": "traveller"
+        },
+        {
+          "code": "EGY",
+          "name": "Egypt",
+          "share": null,
+          "tier": "traveller"
+        },
+        {
+          "code": "FRA",
+          "name": "France",
+          "share": null,
+          "tier": "traveller"
+        },
+        {
+          "code": "AUS",
+          "name": "Australia",
+          "share": null,
+          "tier": "farflung"
+        },
+        {
+          "code": "AZE",
+          "name": "Azerbaijan",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "CHL",
+          "name": "Chile",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "COL",
+          "name": "Colombia",
+          "share": null,
+          "tier": "farflung"
+        },
+        {
+          "code": "DNK",
+          "name": "Denmark",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "ESP",
+          "name": "Spain",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "GBR",
+          "name": "United Kingdom",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "GEO",
+          "name": "Georgia",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "GRC",
+          "name": "Greece",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "IDN",
+          "name": "Indonesia",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "ITA",
+          "name": "Italy",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "JPN",
+          "name": "Japan",
+          "share": null,
+          "tier": "farflung"
+        },
+        {
+          "code": "KAZ",
+          "name": "Kazakhstan",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "NLD",
+          "name": "Netherlands",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "NOR",
+          "name": "Norway",
+          "share": null,
+          "tier": "farflung"
+        },
+        {
+          "code": "PAN",
+          "name": "Panama",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "PRT",
+          "name": "Portugal",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "USA",
+          "name": "United States",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "VEN",
+          "name": "Venezuela",
+          "share": null,
+          "tier": "farflung"
+        },
+        {
+          "code": "YEM",
+          "name": "Yemen",
+          "share": null,
+          "tier": "uncharted"
+        }
+      ],
+      "tiers": {
+        "tourist": 1,
+        "traveller": 3,
+        "wayfarer": 9,
+        "uncharted": 6,
+        "farflung": 5
+      },
+      "hints": {
+        "answerCount": 24,
+        "farflungCount": 5,
+        "initials": [
+          "A",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "I",
+          "J",
+          "K",
+          "N",
+          "P",
+          "R",
+          "S",
+          "T",
+          "U",
+          "V",
+          "Y"
+        ],
+        "topHint": {
+          "initials": "R",
+          "letters": 6
+        }
+      }
+    },
+    {
+      "id": "twelve-grapes",
+      "text": "Pin a country where eating twelve grapes at midnight is a New Year's tradition",
+      "accepts": "country",
+      "note": "One grape at each stroke of midnight, a wish for each month. Portugal's twelve are raisins. The US counts for Puerto Rico and the UK for Gibraltar.",
+      "gems": [
+        "PHL"
+      ],
+      "gemNote": "The Spanish grape custom reached the islands, and many households now set out twelve round fruits as well, round like coins.",
+      "answers": [
+        {
+          "code": "ESP",
+          "name": "Spain",
+          "share": null,
+          "tier": "tourist"
+        },
+        {
+          "code": "MEX",
+          "name": "Mexico",
+          "share": null,
+          "tier": "traveller"
+        },
+        {
+          "code": "COL",
+          "name": "Colombia",
+          "share": null,
+          "tier": "traveller"
+        },
+        {
+          "code": "PRT",
+          "name": "Portugal",
+          "share": null,
+          "tier": "traveller"
+        },
+        {
+          "code": "AND",
+          "name": "Andorra",
+          "share": null,
+          "tier": "farflung"
+        },
+        {
+          "code": "ARG",
+          "name": "Argentina",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "BLZ",
+          "name": "Belize",
+          "share": null,
+          "tier": "farflung"
+        },
+        {
+          "code": "BOL",
+          "name": "Bolivia",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "BRA",
+          "name": "Brazil",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "CHL",
+          "name": "Chile",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "CRI",
+          "name": "Costa Rica",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "CUB",
+          "name": "Cuba",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "DOM",
+          "name": "Dominican Republic",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "ECU",
+          "name": "Ecuador",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "GBR",
+          "name": "United Kingdom",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "GNQ",
+          "name": "Equatorial Guinea",
+          "share": null,
+          "tier": "farflung"
+        },
+        {
+          "code": "GTM",
+          "name": "Guatemala",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "HND",
+          "name": "Honduras",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "ITA",
+          "name": "Italy",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "NIC",
+          "name": "Nicaragua",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "PAN",
+          "name": "Panama",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "PER",
+          "name": "Peru",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "PHL",
+          "name": "Philippines",
+          "share": null,
+          "tier": "farflung"
+        },
+        {
+          "code": "PRY",
+          "name": "Paraguay",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "ROU",
+          "name": "Romania",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "SLV",
+          "name": "El Salvador",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "SMR",
+          "name": "San Marino",
+          "share": null,
+          "tier": "farflung"
+        },
+        {
+          "code": "URY",
+          "name": "Uruguay",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "USA",
+          "name": "United States",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "VEN",
+          "name": "Venezuela",
+          "share": null,
+          "tier": "wayfarer"
+        }
+      ],
+      "tiers": {
+        "tourist": 1,
+        "traveller": 3,
+        "wayfarer": 9,
+        "uncharted": 12,
+        "farflung": 5
+      },
+      "hints": {
+        "answerCount": 30,
+        "farflungCount": 5,
+        "initials": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "G",
+          "H",
+          "I",
+          "M",
+          "N",
+          "P",
+          "R",
+          "S",
+          "U",
+          "V"
+        ],
+        "topHint": {
+          "initials": "S",
+          "letters": 5
+        }
+      }
+    },
+    {
+      "id": "adriatic-coast",
+      "text": "Pin a country with an Adriatic Sea coast",
+      "accepts": "country",
+      "note": "Seven countries border the Adriatic Sea, from the Gulf of Trieste to the IHO boundary across northern Corfu and the Diapontia Islands in Greece.",
+      "gems": [
+        "BIH"
+      ],
+      "gemNote": null,
+      "answers": [
+        {
+          "code": "ITA",
+          "name": "Italy",
+          "share": null,
+          "tier": "tourist"
+        },
+        {
+          "code": "HRV",
+          "name": "Croatia",
+          "share": null,
+          "tier": "traveller"
+        },
+        {
+          "code": "ALB",
+          "name": "Albania",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "MNE",
+          "name": "Montenegro",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "BIH",
+          "name": "Bosnia and Herzegovina",
+          "share": null,
+          "tier": "farflung"
+        },
+        {
+          "code": "GRC",
+          "name": "Greece",
+          "share": null,
+          "tier": "farflung"
+        },
+        {
+          "code": "SVN",
+          "name": "Slovenia",
+          "share": null,
+          "tier": "uncharted"
+        }
+      ],
+      "tiers": {
+        "tourist": 1,
+        "traveller": 1,
+        "wayfarer": 2,
+        "uncharted": 1,
+        "farflung": 2
+      },
+      "hints": {
+        "answerCount": 7,
+        "farflungCount": 2,
+        "initials": [
+          "A",
+          "B",
+          "C",
+          "G",
+          "I",
+          "M",
+          "S"
+        ],
+        "topHint": {
+          "initials": "I",
+          "letters": 5
+        }
+      }
+    },
+    {
+      "id": "byzantine-empire",
+      "text": "Pin a country whose land was once part of the Byzantine Empire",
+      "accepts": "country",
+      "note": "Any land ruled from Constantinople between 395 and 1453 counts, including Justinian's reconquests. The UK counts for its bases on Cyprus.",
+      "gems": [
+        "MCO",
+        "GBR",
+        "SMR"
+      ],
+      "gemNote": null,
+      "answers": [
+        {
+          "code": "TUR",
+          "name": "Türkiye",
+          "share": null,
+          "tier": "tourist"
+        },
+        {
+          "code": "GRC",
+          "name": "Greece",
+          "share": null,
+          "tier": "traveller"
+        },
+        {
+          "code": "EGY",
+          "name": "Egypt",
+          "share": null,
+          "tier": "traveller"
+        },
+        {
+          "code": "BGR",
+          "name": "Bulgaria",
+          "share": null,
+          "tier": "traveller"
+        },
+        {
+          "code": "ALB",
+          "name": "Albania",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "ARM",
+          "name": "Armenia",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "BIH",
+          "name": "Bosnia and Herzegovina",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "CHE",
+          "name": "Switzerland",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "CYP",
+          "name": "Cyprus",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "DZA",
+          "name": "Algeria",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "ESP",
+          "name": "Spain",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "FRA",
+          "name": "France",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "GBR",
+          "name": "United Kingdom",
+          "share": null,
+          "tier": "farflung"
+        },
+        {
+          "code": "GEO",
+          "name": "Georgia",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "HRV",
+          "name": "Croatia",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "IRN",
+          "name": "Iran",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "ISR",
+          "name": "Israel",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "ITA",
+          "name": "Italy",
+          "share": null,
+          "tier": "traveller"
+        },
+        {
+          "code": "JOR",
+          "name": "Jordan",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "LBN",
+          "name": "Lebanon",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "LBY",
+          "name": "Libya",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "MAR",
+          "name": "Morocco",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "MCO",
+          "name": "Monaco",
+          "share": null,
+          "tier": "farflung"
+        },
+        {
+          "code": "MKD",
+          "name": "North Macedonia",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "MLT",
+          "name": "Malta",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "MNE",
+          "name": "Montenegro",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "PSE",
+          "name": "Palestine",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "ROU",
+          "name": "Romania",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "RUS",
+          "name": "Russia",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "SAU",
+          "name": "Saudi Arabia",
+          "share": null,
+          "tier": "farflung"
+        },
+        {
+          "code": "SMR",
+          "name": "San Marino",
+          "share": null,
+          "tier": "farflung"
+        },
+        {
+          "code": "SRB",
+          "name": "Serbia",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "SVN",
+          "name": "Slovenia",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "SYR",
+          "name": "Syria",
+          "share": null,
+          "tier": "traveller"
+        },
+        {
+          "code": "TUN",
+          "name": "Tunisia",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "UKR",
+          "name": "Ukraine",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "VAT",
+          "name": "Vatican City",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "XKX",
+          "name": "Kosovo",
+          "share": null,
+          "tier": "uncharted"
+        }
+      ],
+      "tiers": {
+        "tourist": 1,
+        "traveller": 5,
+        "wayfarer": 13,
+        "uncharted": 15,
+        "farflung": 4
+      },
+      "hints": {
+        "answerCount": 38,
+        "farflungCount": 4,
+        "initials": [
+          "A",
+          "B",
+          "C",
+          "E",
+          "F",
+          "G",
+          "I",
+          "J",
+          "K",
+          "L",
+          "M",
+          "N",
+          "P",
+          "R",
+          "S",
+          "T",
+          "U",
+          "V"
+        ],
+        "topHint": {
+          "initials": "T",
+          "letters": 7
+        }
+      }
+    },
+    {
+      "id": "new-year-before-japan",
+      "text": "Pin a country that enters the New Year before Japan (Mainland and overseas territories included)",
+      "accepts": "country",
+      "note": "Japan keeps UTC+9, so UTC+9:30 to UTC+14 count. France counts for New Caledonia and Wallis and Futuna, and the US for Guam, the Marianas and Wake Island. South Korea ties Japan.",
+      "gems": [
+        "NRU",
+        "MHL"
+      ],
+      "gemNote": null,
+      "answers": [
+        {
+          "code": "NZL",
+          "name": "New Zealand",
+          "share": null,
+          "tier": "tourist"
+        },
+        {
+          "code": "AUS",
+          "name": "Australia",
+          "share": null,
+          "tier": "traveller"
+        },
+        {
+          "code": "RUS",
+          "name": "Russia",
+          "share": null,
+          "tier": "traveller"
+        },
+        {
+          "code": "FJI",
+          "name": "Fiji",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "FRA",
+          "name": "France",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "FSM",
+          "name": "Micronesia",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "KIR",
+          "name": "Kiribati",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "MHL",
+          "name": "Marshall Islands",
+          "share": null,
+          "tier": "farflung"
+        },
+        {
+          "code": "NRU",
+          "name": "Nauru",
+          "share": null,
+          "tier": "farflung"
+        },
+        {
+          "code": "PNG",
+          "name": "Papua New Guinea",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "SLB",
+          "name": "Solomon Islands",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "TON",
+          "name": "Tonga",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "TUV",
+          "name": "Tuvalu",
+          "share": null,
+          "tier": "farflung"
+        },
+        {
+          "code": "USA",
+          "name": "United States",
+          "share": null,
+          "tier": "wayfarer"
+        },
+        {
+          "code": "VUT",
+          "name": "Vanuatu",
+          "share": null,
+          "tier": "uncharted"
+        },
+        {
+          "code": "WSM",
+          "name": "Samoa",
+          "share": null,
+          "tier": "wayfarer"
+        }
+      ],
+      "tiers": {
+        "tourist": 1,
+        "traveller": 2,
+        "wayfarer": 6,
+        "uncharted": 4,
+        "farflung": 3
+      },
+      "hints": {
+        "answerCount": 16,
+        "farflungCount": 3,
+        "initials": [
+          "A",
+          "F",
+          "K",
+          "M",
+          "N",
+          "P",
+          "R",
+          "S",
+          "T",
+          "U",
+          "V"
+        ],
+        "topHint": {
+          "initials": "N Z",
+          "letters": 10
+        }
+      }
+    }
+  ]
+}
