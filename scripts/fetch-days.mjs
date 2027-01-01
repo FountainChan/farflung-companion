@@ -12,7 +12,7 @@
  * - fails closed on any unexpected shape; partial writes never happen
  *   (files are written after the whole run validates).
  */
-import { mkdir, writeFile, readFile } from 'node:fs/promises';
+import { access, mkdir, writeFile, readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { INDEX_URL, dayUrl, decodeDeck, isCalendarDate, normalizeDay, todayIn, FIRST_DAY } from '../src/farflung.js';
@@ -30,8 +30,27 @@ const COUNTRY_ALIASES = {
   ATC: 'Akrotiri',
 };
 
+const fileExists = (file) => access(file).then(() => true, () => false);
+
 async function getJson(url) {
   const res = await fetch(url, { headers: { 'user-agent': UA, accept: 'application/json' }, signal: AbortSignal.timeout(TIMEOUT_MS) });
+  if (!res.ok) throw new Error(`GET ${url} -> ${res.status}`);
+  return res.json();
+}
+
+/**
+ * Day files close upstream a few days after they are dealt: once closed the
+ * game answers 403 "This day has closed." instead of the deck. That is an
+ * expected end-of-life signal, distinct from a network or WAF failure.
+ * Returns null when the day has closed; throws on any other failure.
+ */
+async function getDayJson(url) {
+  const res = await fetch(url, { headers: { 'user-agent': UA, accept: 'application/json' }, signal: AbortSignal.timeout(TIMEOUT_MS) });
+  if (res.status === 403) {
+    const body = await res.text();
+    if (/this day has closed/i.test(body)) return null;
+    throw new Error(`GET ${url} -> 403`);
+  }
   if (!res.ok) throw new Error(`GET ${url} -> ${res.status}`);
   return res.json();
 }
@@ -64,14 +83,30 @@ async function main() {
   const skippedFuture = index.days.length - days.length;
 
   await mkdir(path.join(DATA, 'days'), { recursive: true });
+  // Keep refreshing recently dealt days so upstream corrections are picked up;
+  // older committed snapshots stay frozen once the game closes their day file.
+  const refreshCutoff = new Date(Date.parse(`${todayUtc}T00:00:00Z`) - 10 * 86400000).toISOString().slice(0, 10);
   let written = 0;
+  let closed = 0;
+  let skippedExisting = 0;
+  const closedMissing = [];
   const errors = [];
   for (const date of days) {
+    const file = path.join(DATA, 'days', `${date}.json`);
+    const hasSnapshot = await fileExists(file);
+    if (hasSnapshot && date < refreshCutoff) {
+      skippedExisting += 1;
+      continue;
+    }
     try {
-      const raw = await getJson(dayUrl(date));
+      const raw = await getDayJson(dayUrl(date));
+      if (raw === null) {
+        closed += 1;
+        if (!hasSnapshot) closedMissing.push(date);
+        continue;
+      }
       const deck = decodeDeck(raw.deck);
       const record = normalizeDay(deck, countryName, date);
-      const file = path.join(DATA, 'days', `${date}.json`);
       await writeFile(file, `${JSON.stringify(record, null, 2)}\n`);
       written += 1;
     } catch (err) {
@@ -87,12 +122,16 @@ async function main() {
     daysTotal: index.days.length,
     daysSkippedFutureOrRecent: skippedFuture,
     daysWritten: written,
+    daysClosed: closed,
+    daysSkippedExisting: skippedExisting,
+    closedMissing,
     firstDay: FIRST_DAY,
     errors,
   };
   await writeFile(path.join(DATA, 'days-index.json'), `${JSON.stringify(manifest, null, 2)}\n`);
 
-  console.log(`[fetch-days] wrote ${written}/${days.length} days (skipped ${skippedFuture} future entries), errors: ${errors.length}`);
+  console.log(`[fetch-days] wrote ${written}/${days.length} days (skipped ${skippedFuture} future entries, ${skippedExisting} closed snapshots kept, ${closed} closed upstream), errors: ${errors.length}`);
+  if (closedMissing.length) console.warn(`[fetch-days] closed before first collection: ${closedMissing.join(', ')}`);
   if (errors.length) {
     for (const e of errors) console.error(`[fetch-days] ${e}`);
     process.exitCode = 1;
